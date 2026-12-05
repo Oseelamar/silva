@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Silva Injury Law — We Tell Stories That Win</title>
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="preload" href="assets/fonts/TestNational2Condensed-Bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"National 2 Condensed";src:url(assets/fonts/TestNational2Condensed-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"National 2 Condensed";src:url(assets/fonts/TestNational2Condensed-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"National 2 Condensed";src:url(assets/fonts/TestNational2Condensed-Extrabold.otf) format("opentype");font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/fonts/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+
+:root{
+  --cream:#F6F2EA;      /* page */
+  --sand:#ECE5D8;       /* panels, faq items */
+  --sand-2:#E3DACA;
+  --ink:#1F1712;        /* text + dark buttons */
+  --ink-60:rgba(31,23,18,.62);
+  --ink-10:rgba(31,23,18,.08);
+  --orange:#E15B00;     /* logo orange */
+  --orange-hi:#FF7A1F;
+  --orange-dk:#C24E00;
+  --black:#14100D;
+  --line-l:rgba(255,255,255,.2);
+  --disp:"National 2 Condensed","Arial Narrow",sans-serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --peach:#F6D9C2;
+  --apricot:#F0B488;
+  --wrap:1320px;
+  --pad:clamp(20px,4vw,60px);
+  --ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--sans);font-weight:400;color:var(--ink);background:var(--cream);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:100%;max-width:calc(var(--wrap) + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.h-xl,.h-l,.h-m{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:0;line-height:.92}
+.h-l{font-size:clamp(46px,calc(6.4vw - 4px),92px)}
+.h-m{font-size:clamp(42px,4.6vw,66px);line-height:.94}
+.tag{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:7px;background:var(--ink-10);font-size:11.5px;font-weight:500;letter-spacing:.13em;text-transform:uppercase}
+
+/* ── Buttons (Understory shape, Castle type) ───────── */
+.btn{position:relative;display:inline-flex;align-items:center;height:52px;padding:0 20px;border-radius:10px;font-family:var(--sans);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;line-height:1;white-space:nowrap;transition:background .3s var(--ease),color .3s var(--ease)}
+.btn--dark{background:var(--ink);color:#fff;padding-right:68px}
+.btn--dark .btn__ic{position:absolute;right:5px;top:5px;width:42px;height:42px;border-radius:7px;background:var(--orange);display:grid;place-items:center;overflow:hidden;transition:width .45s var(--ease),height .45s var(--ease),top .45s var(--ease),right .45s var(--ease),border-radius .45s var(--ease)}
+.btn__ic svg{width:18px;height:18px;transition:transform .45s var(--ease)}
+.btn--dark:hover .btn__ic{width:100%;height:100%;top:0;right:0;border-radius:10px}
+.btn--dark:hover .btn__ic svg{transform:translateX(2px)}
+.btn--dark .btn__t{position:relative;z-index:1;transition:color .35s var(--ease)}
+.btn--dark:hover .btn__t{color:#fff}
+.btn--dark:hover .btn__ic{justify-items:end;padding-right:17px}
+.btn--soft{background:var(--ink-10);color:var(--ink)}
+.btn--soft:hover{background:rgba(31,23,18,.14)}
+.btn--glass{background:rgba(255,255,255,.14);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.btn--glass:hover{background:rgba(255,255,255,.24)}
+.btn--light{background:#fff;color:var(--ink);height:42px;padding:0 20px;border-radius:999px}
+.btn--sm{height:42px}
+.btn--sm.btn--dark{padding-right:56px}
+.btn--sm .btn__ic{width:34px;height:34px;top:4px;right:4px;border-radius:6px}
+
+/* ── Header ─────────────────────────────────────────── */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;padding:14px var(--pad);transition:transform .5s var(--ease)}
+.hdr__bar{max-width:calc(var(--wrap) + 40px);margin:0 auto;height:68px;display:flex;align-items:center;gap:28px;padding:0 10px 0 20px;border-radius:16px;transition:background .4s var(--ease),box-shadow .4s var(--ease)}
+.hdr__logo{position:relative;width:150px;height:48px;flex:none}
+.hdr__logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .35s}
+.hdr__logo .dk{opacity:0}
+.hdr nav{display:flex;gap:28px;margin:0 auto;color:#fff;transition:color .35s}
+.hdr nav a,.hdr__tel{font-family:var(--sans);font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.hdr nav a{opacity:.9;transition:opacity .3s,color .3s}
+.hdr nav a:hover{opacity:1;color:var(--orange-hi)}
+.hdr__tel{color:#fff;transition:color .35s;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.hdr__tel i{width:8px;height:8px;border-radius:50%;background:#3fbf6a;box-shadow:0 0 0 4px rgba(63,191,106,.22)}
+.hdr.solid .hdr__bar{background:rgba(236,229,216,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.hdr.solid nav,.hdr.solid .hdr__tel{color:var(--ink)}
+.hdr.solid nav a:hover{color:var(--orange)}
+.hdr.solid .lt{opacity:0}.hdr.solid .dk{opacity:1}
+.hdr .btn--glass{transition:background .35s,color .35s}
+.hdr.solid .btn--glass{background:var(--ink);color:#fff}
+@media (max-width:1100px){.hdr nav{display:none}.hdr__tel{margin-left:auto}}
+@media (max-width:720px){.hdr{padding:10px 12px}.hdr__bar{height:60px;padding:0 6px 0 14px;gap:10px;justify-content:space-between}.hdr__logo{width:118px;height:40px}.hdr__tel{display:none}.hdr .btn--glass{padding:0 14px}}
+
+/* ── Hero (BMD) ─────────────────────────────────────── */
+.hero{position:relative;height:100svh;min-height:640px;color:#fff;overflow:hidden;background:#120d0a}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,13,10,.55) 0%,rgba(18,13,10,0) 22%,rgba(18,13,10,0) 45%,rgba(18,13,10,.78) 100%)}
+.hero__in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding-bottom:clamp(28px,4vw,52px)}
+.hero__row{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.hero h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(68px,11.5vw,184px);line-height:.84;letter-spacing:0;color:#FFF6EE}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 b{display:block;font-weight:inherit;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 span:nth-child(2) b{animation-delay:.12s}
+.hero h1 em{font-style:normal;color:var(--orange)}
+@keyframes rise{to{transform:none}}
+.hero__side{max-width:520px;padding-bottom:10px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.hero__side p{font-size:16px;line-height:1.6;color:rgba(255,246,238,.86);margin-bottom:22px}
+.hero__cta{display:flex;gap:10px;flex-wrap:nowrap}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero__sound{position:absolute;z-index:3;right:var(--pad);top:120px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center;color:#fff}
+.hero__sound svg{width:20px;height:20px}
+.hero__sound .on{display:none}.hero__sound.is-on .on{display:block}.hero__sound.is-on .off{display:none}
+
+/* ── Trust strip ────────────────────────────────────── */
+.trust{padding:44px 0 56px}
+.trust .wrap{display:flex;flex-direction:column;align-items:center;gap:32px}
+.trust__pills{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:9px;height:38px;padding:0 14px;border-radius:9px;background:var(--sand);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.pill svg{width:16px;height:16px;color:var(--orange)}
+.awards{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:960px;border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;background:var(--sand-2);gap:1px}
+.awards li{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:18px;padding:28px 18px 24px;background:var(--cream);text-align:center}
+.awards__logo{height:60px;display:grid;place-items:center}
+.awards img{height:30px;width:auto;max-width:100%;filter:grayscale(1) contrast(1.1);opacity:.85;mix-blend-mode:multiply}
+.awards img.sq{height:60px}
+.awards img.sl{height:24px}
+.awards__cap{font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60);line-height:1.4}
+
+/* ── Story / scroll-ink reveal (Understory) ─────────── */
+.story{position:relative;padding:150px 0 140px}
+.story__in{max-width:620px;margin:0 auto;position:relative}
+.float{position:relative;height:170px;margin-bottom:30px}
+.fsq{position:absolute;width:88px;height:88px;border-radius:18px;display:grid;place-items:center;background:#fff;color:#EA580C;box-shadow:0 1px 0 rgba(31,23,18,.04),0 18px 40px -18px rgba(31,23,18,.28);animation:bob 7s ease-in-out infinite;will-change:transform}
+.fsq svg{width:54px;height:54px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fs1{left:calc(50% - 134px);top:58px;--r:-7deg;z-index:1;background:#EA580C;color:#fff;animation-delay:-1s}
+.fs2{left:calc(50% - 52px);top:16px;--r:5deg;z-index:2;animation-delay:-3.5s}
+.fs3{left:calc(50% + 24px);top:66px;--r:-4deg;z-index:3;background:#2B2420;color:#fff;animation-delay:-5s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-9px) rotate(var(--r))}}
+.story h2{margin-bottom:30px}
+.ink p{font-size:clamp(19px,1.6vw,22px);line-height:1.5;font-weight:500;margin-bottom:28px}
+.ink .w{color:var(--ink);opacity:.18;transition:opacity .25s linear}
+.ink .w.on{opacity:1}
+.ink .last{font-weight:700}
+
+/* ── Impact bars (Understory) ───────────────────────── */
+.impact{padding:40px 0 64px}
+.impact__head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;max-width:1040px;margin:0 auto 44px}
+.impact__head .h-l{font-size:clamp(40px,4.6vw,64px)}
+.impact__head p{color:var(--ink-60);font-size:16px;max-width:360px}
+.impact__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;max-width:1040px;margin:0 auto}
+.case{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);grid-template-rows:var(--tall,440px) auto;column-gap:8px;align-items:end}
+.case__who{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 2px 0;border-top:1px solid var(--ink-10)}
+.case__who b{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:26px;line-height:1}
+.case__who span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60);white-space:nowrap}
+.offer{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.offer__l{font-size:13px;line-height:1.3;color:var(--ink-60);padding:0 2px 10px}
+.offer__l b{display:block;font-family:var(--disp);font-size:28px;line-height:1;margin-top:4px;font-weight:700;color:var(--ink)}
+.offer__bar,.won{border-radius:12px 12px 0 0;transform-origin:bottom;transform:scaleY(.0001);transition:transform 1.3s var(--ease)}
+.offer__bar{height:var(--o);min-height:8px;background:var(--ink-10)}
+.won{height:100%;padding:24px 18px;display:flex;flex-direction:column;justify-content:space-between;transition-delay:.25s}
+.won>*{opacity:0;transition:opacity .6s 1s}
+.impact.in .offer__bar,.impact.in .won{transform:none}
+.impact.in .won>*{opacity:1}
+.impact.in .case:nth-child(2) .offer__bar{transition-delay:.12s}.impact.in .case:nth-child(2) .won{transition-delay:.37s}
+.won__x{font-family:var(--disp);font-size:clamp(64px,6.4vw,96px);font-weight:800;line-height:.85}
+.won__x small{font-size:.5em;margin-left:2px}
+.won__k{display:block;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-top:12px;opacity:.75}
+.won__l{font-size:14px;line-height:1.35}
+.won__l b{display:block;font-family:var(--disp);font-size:36px;line-height:1;font-weight:700;margin-bottom:6px}
+.c1 .won{background:var(--peach)}
+.c2 .won{background:var(--apricot)}
+.c3 .won{background:#EA580C;color:#fff}
+.impact__base{background:var(--sand);border-radius:28px 28px 0 0}
+
+/* ── Results rail ───────────────────────────────────── */
+.results{background:var(--sand);padding:90px 0 110px;margin-top:-1px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.sec-head p{max-width:460px;color:var(--ink-60);margin-top:16px}
+.marq{overflow:hidden;padding:4px 0 6px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marq__track{display:flex;width:max-content;animation:marq 150s linear infinite}
+.marq:hover .marq__track{animation-play-state:paused}
+.marq__set{display:flex;gap:14px;padding-right:14px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.res{flex:none;width:300px;background:var(--cream);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:30px;min-height:240px;transition:transform .4s var(--ease),background .3s}
+.res__type{height:24px;display:inline-flex;align-items:center;padding:0 9px;border-radius:6px;background:var(--peach);color:#9A3E00;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.res:hover{transform:translateY(-4px);background:#fff}
+.res__t{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:500;color:var(--ink-60)}
+.res__n{font-family:var(--disp);font-size:clamp(52px,4.8vw,72px);font-weight:700;line-height:.9;margin-top:auto}
+.res__n small{font-size:.5em;font-weight:700;margin-left:2px}
+.res__d{font-size:15px;line-height:1.4;color:var(--ink-60);border-top:1px solid var(--sand-2);padding-top:14px}
+.disc{margin-top:22px;font-size:13px;color:var(--ink-60)}
+
+/* ── Practice areas (BMD region cards) ──────────────── */
+/* 3-step path */
+.path{background:var(--cream);padding:30px 0}
+.path__track{position:relative}
+.path__pin{position:sticky;top:0;min-height:100vh;display:flex;align-items:center;padding:96px 0 36px}
+.path__pin>.wrap{width:100%}
+.path__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.path__intro .h-l{margin:16px 0 24px}
+.path__intro p{color:var(--ink-60);max-width:470px;margin-bottom:14px}
+.path__intro p.lead{color:var(--ink);font-size:19px;line-height:1.45;font-weight:500}
+.path__intro .btn{margin-top:18px}
+.path.flat .path__pin{position:static;min-height:0;padding:80px 0}
+.steps-track{position:relative}
+.steps{list-style:none;display:flex;flex-direction:column;gap:18px}
+.step{--o:0;position:relative;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:var(--sand);border-radius:16px;padding:calc(20px + 10px * var(--o)) 30px calc(20px + 12px * var(--o));cursor:pointer}
+.step.on{cursor:default}
+.step:first-child{--o:1}
+.step:not(:last-child)::before,.step:not(:last-child)::after{content:"";position:absolute;top:calc(100% - 2px);height:22px;width:14px;background:linear-gradient(90deg,var(--sand-2),var(--sand) 35%,var(--sand) 65%,var(--sand-2))}
+.step:not(:last-child)::before{left:55px}
+.step:not(:last-child)::after{right:48px}
+.step>div{min-height:64px;display:flex;flex-direction:column;justify-content:center}
+.step__n{width:64px;height:64px;border-radius:12px;background:var(--sand-2);color:var(--ink);display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:40px;line-height:1;padding-top:3px;transition:background .45s var(--ease),color .45s var(--ease)}
+.step.on .step__n{background:#EA580C;color:#fff}
+.step h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:34px;line-height:.95;color:var(--ink-60);transition:color .45s var(--ease)}
+.step.on h3{color:var(--ink)}
+.step__b{height:calc(var(--h,0px) * var(--o));overflow:hidden}
+.step__b>p{padding-top:12px;color:var(--ink-60);opacity:calc(var(--o) * var(--o))}
+.areas{background:var(--peach);padding:100px 0 110px}
+.areas .h-l{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{position:relative;aspect-ratio:1/1;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.02);transition:transform 1s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(24,16,11,.38);transition:background .5s var(--ease)}
+.card h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(36px,3.1vw,50px);line-height:.9}
+.card .btn{margin-top:22px}
+.card:hover img{transform:scale(1.08)}
+.card:hover::before{background:rgba(24,16,11,.55)}
+.card:hover .btn{background:var(--orange);color:#fff}
+
+/* ── Testimonials ───────────────────────────────────── */
+.voices{padding:120px 0}
+.tstrip{display:flex;align-items:stretch;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;margin-right:calc(-1 * var(--pad));padding-right:var(--pad)}
+.tstrip::-webkit-scrollbar{display:none}
+.tstrip{scroll-behavior:smooth}
+.tnav{display:flex;gap:8px}
+.tnav__b{width:52px;height:52px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background .3s,opacity .3s}
+.tnav__b:hover{background:var(--orange)}
+.tnav__b:disabled{opacity:.3;pointer-events:none}
+.tnav__b svg{width:20px;height:20px}
+.tv{position:relative;flex:none;width:clamp(300px,30vw,420px);aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:#1a1411;color:#fff;scroll-snap-align:start}
+.tv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tv::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(18,13,10,.78));transition:opacity .4s}
+.tv.playing::after,.tv.playing figcaption,.tv.playing .tv__play{opacity:0;pointer-events:none}
+.tv__play{position:absolute;z-index:2;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--orange);display:grid;place-items:center;transition:transform .4s var(--ease),opacity .3s}
+.tv__play svg{width:22px;height:22px;margin-left:4px}
+.tv:hover .tv__play{transform:scale(1.08)}
+.tv figcaption{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;transition:opacity .3s}
+.tv figcaption b{display:block;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:30px;line-height:1}
+.tv figcaption span{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.tq{flex:none;width:clamp(240px,21vw,300px);border-radius:20px;background:var(--sand);padding:26px;display:flex;flex-direction:column;scroll-snap-align:start}
+.tq__mark{font-family:var(--disp);font-weight:800;font-size:180px;line-height:.78;color:var(--orange);height:92px;margin:-6px 0 10px -4px}
+.tq q{font-size:16px;line-height:1.55;font-weight:500;quotes:none}
+.tq footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:18px;border-top:1px solid var(--sand-2);font-size:14px}
+.tq footer b{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:30px;line-height:1}
+.stars{color:var(--orange);letter-spacing:2px;font-size:14px}
+.voices__foot{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:20px;flex-wrap:wrap}
+.g-rate{display:flex;align-items:center;gap:14px;font-size:16px;font-weight:500}
+.g-rate strong{font-family:var(--disp);font-size:48px;font-weight:700;line-height:1}
+
+/* ── FAQ (Understory) ───────────────────────────────── */
+.faq{padding:70px 0 130px}
+.faq__head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;margin-bottom:56px}
+.faq__list{max-width:660px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.qa{background:var(--sand);border-radius:16px;padding:7px;transition:padding .4s var(--ease)}
+.qa.open{padding-bottom:18px}
+.qa__h{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:52px;padding-left:11px;text-align:left;font-size:17px;font-weight:600;letter-spacing:-.3px;line-height:1.35}
+.qa__x{flex:none;width:52px;height:52px;border-radius:10px;background:var(--sand-2);display:grid;place-items:center;transition:background .3s}
+.qa__x svg{width:20px;height:20px;transition:transform .45s var(--ease)}
+.qa__h:hover .qa__x{background:#DBD0BD}
+.qa.open .qa__x svg{transform:rotate(45deg)}
+.qa__b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.qa.open .qa__b{grid-template-rows:1fr}
+.qa__b>div{overflow:hidden}
+.qa__b p{padding:16px 11px 0;font-size:15.5px;line-height:1.6;color:var(--ink)}
+
+/* ── Locations ──────────────────────────────────────── */
+.locs{padding:40px 0 120px}
+.locs__note{max-width:380px;color:var(--ink-60);font-size:15px}
+.locs__grid{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;background:var(--sand-2);gap:1px}
+.loc{position:relative;display:flex;flex-direction:column;gap:8px;min-height:212px;padding:20px 18px;background:var(--cream);transition:background .35s var(--ease)}
+.loc__tag{align-self:flex-start;height:22px;display:inline-flex;align-items:center;padding:0 8px;border-radius:6px;background:var(--ink-10);font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60)}
+.loc__tag--open{background:var(--peach);color:#9A3E00}
+.loc__city{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:32px;line-height:.92;margin-top:8px}
+.loc__addr{font-size:14px;line-height:1.45;color:var(--ink-60)}
+.loc__dir{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.loc__dir::after{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 4.5 16.5 10 11 15.5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 4.5 16.5 10 11 15.5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .4s var(--ease)}
+.loc:hover{background:#fff}
+.loc:hover .loc__dir{color:var(--orange)}
+.loc:hover .loc__dir::after{transform:translateX(4px)}
+
+/* ── Consultation ───────────────────────────────────── */
+.consult{padding:0 var(--pad) 14px}
+.consult__box{max-width:calc(var(--wrap) + 40px);margin:0 auto;border-radius:28px;background:#EA580C;color:#fff;padding:clamp(40px,5vw,72px);display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,5vw,80px);align-items:start}
+.consult__side{position:sticky;top:110px}
+.consult__side .h-l{margin:18px 0 20px;max-width:520px}
+.consult__side p{font-size:17px;font-weight:500;max-width:420px;color:#fff}
+.tag--ink{background:rgba(255,255,255,.22);color:#fff}
+.consult__tel{display:inline-block;margin:30px 0 26px;font-family:var(--disp);font-weight:700;font-size:clamp(46px,4.6vw,68px);line-height:1;transition:color .3s}
+.consult__tel{color:#fff}.consult__tel:hover{color:#FFE3CC}
+.consult__pts{list-style:none;display:flex;flex-direction:column;gap:10px}
+.consult__pts li{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.consult__pts li{color:#fff}.consult__pts svg{width:20px;height:20px;color:#22C55E;--tick:#fff}
+.form{background:var(--cream);color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px}
+.form__row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:flex;flex-direction:column;gap:7px}
+.form label>span{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.form label>span em{font-style:normal;font-weight:500;letter-spacing:.08em;color:var(--ink-60);margin-left:4px}
+.form input,.form select,.form textarea{font:inherit;font-size:15px;color:var(--ink);width:100%;min-height:50px;padding:12px 14px;border:1px solid transparent;border-radius:10px;background:var(--sand);outline:none;transition:border-color .25s,background .25s}
+.form select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%231F1712' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:12px}
+.form textarea{resize:vertical;min-height:110px}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--ink);background:#fff}
+.form .bad{border-color:#C9381A;background:#FFF4EF}
+.form__count{align-self:flex-end;font-size:12px;color:var(--ink-60)}
+.form__check{flex-direction:row!important;align-items:flex-start;gap:12px!important}
+.form__check input{width:20px;min-height:0;height:20px;flex:none;margin-top:2px;accent-color:var(--orange);padding:0}
+.form__check span{font-size:12.5px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;line-height:1.5;color:var(--ink-60)}
+.form__check a{text-decoration:underline}
+.form__go{align-self:flex-start;margin-top:4px}
+.form__ok{display:none;padding:14px 16px;border-radius:10px;background:var(--peach);font-weight:600}
+.form.sent .form__ok{display:block}
+.form.sent .form__go{opacity:.4;pointer-events:none}
+.ftr__cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.ftr__cols b{display:block;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.ftr__cols a{display:block;padding:4px 0;color:var(--ink-60);transition:color .3s}
+.ftr__cols a:hover{color:var(--orange)}
+
+/* ── Footer ───────────────────────────────────────── */
+.ftr{padding:70px 0 40px;font-size:15px}
+.ftr__top{display:grid;grid-template-columns:1.3fr 2fr;gap:60px;padding-bottom:50px;border-bottom:1px solid var(--sand-2)}
+.ftr__top p{color:var(--ink-60);margin-top:18px;max-width:380px}
+.ftr__bot{display:flex;justify-content:space-between;gap:20px;padding-top:26px;color:var(--ink-60);font-size:14px;flex-wrap:wrap}
+.ftr__bot nav{display:flex;gap:22px;flex-wrap:wrap}
+
+/* ── Mobile call bar ────────────────────────────────── */
+.mbar{display:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+    .locs__grid{grid-template-columns:repeat(3,1fr)}
+  .consult__box{grid-template-columns:1fr}
+  .consult__side{position:static}
+    .impact__grid{gap:16px}
+}
+@media (max-width:720px){
+  body{font-size:15px}
+  .hero{min-height:600px}
+  .hero__row{flex-direction:column;align-items:flex-start;gap:22px}
+  .hero h1{font-size:clamp(64px,19vw,92px)}
+  .hero__side{max-width:none}
+  .hero__cta{flex-wrap:wrap}
+  .hero__side p{font-size:15px}
+  .hero__sound{top:92px}
+  .hero__in{padding-bottom:96px}
+  .trust{padding:32px 0 40px}
+  .trust .wrap{gap:24px}
+  .trust__pills{flex-direction:column;align-items:center}
+  .awards{grid-template-columns:1fr 1fr}
+  .awards li{padding:20px 12px 16px;gap:12px}
+  .awards__logo{height:48px}
+  .awards img{height:22px}.awards img.sq{height:48px}.awards img.sl{height:18px}
+  .awards__cap{font-size:9.5px;letter-spacing:.1em}
+  .story{padding:100px 0 90px}
+  .story__in{padding:0 18px}
+  .story .h-m{font-size:34px}
+  .ink p{font-size:17px;margin-bottom:22px}
+  .float{margin-left:-6px;margin-right:-6px}
+  .float{height:150px}
+  .fsq{width:76px;height:76px;border-radius:16px}
+  .fsq svg{width:46px;height:46px}
+  .fs1{left:calc(50% - 116px);top:52px}.fs2{left:calc(50% - 45px);top:14px}.fs3{left:calc(50% + 20px);top:58px}
+  .impact__head{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:32px}
+  .impact__grid{grid-template-columns:1fr}
+  .impact__grid .c2{display:none}
+  .case{--tall:320px;column-gap:8px}
+  .won{padding:20px 16px}
+  .won__x{font-size:76px}
+  .won__l b{font-size:32px}
+  .offer__l b{font-size:24px}
+  .case__who b{font-size:22px}
+  .impact{padding-bottom:48px}
+  .b1{--h:200px}.b2{--h:262px}.b3{--h:360px}
+  .results,.areas{padding:72px 0 80px}
+  .sec-head{flex-direction:column;align-items:flex-start;margin-bottom:28px}
+    .res{width:260px;min-height:220px}
+  .path{padding:80px 0}
+  .path__pin{position:static;min-height:0;display:block;padding:0}
+  .path__grid{grid-template-columns:1fr;gap:0}
+  .steps-track{margin-top:22vh}
+  .steps{position:sticky;top:90px;gap:14px}
+  .path.flat .steps{position:static}
+  .path.flat .steps-track{margin-top:36px}
+  .step{gap:16px;padding:calc(14px + 6px * var(--o)) 16px calc(14px + 8px * var(--o))}
+  .step:not(:last-child)::before,.step:not(:last-child)::after{height:18px;width:12px}
+  .step:not(:last-child)::before{left:33px}
+  .step:not(:last-child)::after{right:32px}
+  .step>div{min-height:46px}
+  .step__n{width:46px;height:46px;font-size:30px;border-radius:10px}
+  .step h3{font-size:24px}
+  /* practice areas on phones: two cards per row */
+  .cards{grid-template-columns:1fr 1fr;gap:10px}
+  .card{padding:10px}
+  .card h3{font-size:25px}
+  .card .btn{margin-top:12px;height:32px;padding:0 12px;font-size:9.5px;letter-spacing:.12em}
+  .voices{padding:80px 0}
+  .tstrip{gap:14px}
+  .tv{width:82vw}
+  .tq{width:66vw}
+  .faq{padding:20px 0 90px}
+  .faq__head{margin-bottom:36px}
+  .qa__h{font-size:16px}
+  .qa__x{width:46px;height:46px}
+    .ftr__top{grid-template-columns:1fr;gap:34px}
+  .ftr__cols{grid-template-columns:1fr 1fr}
+  .locs{padding:20px 0 80px}
+  .locs__grid{grid-template-columns:1fr 1fr}
+  .loc{min-height:190px;padding:16px 14px}
+  .loc__city{font-size:27px}
+  .loc__addr{font-size:13px}
+  .consult{padding:0 10px 10px}
+  .consult__box{border-radius:22px;padding:40px 18px 18px}
+  .form{padding:20px 16px}
+  .form__row{grid-template-columns:1fr}
+  .form__go{align-self:stretch;justify-content:center}
+    .mbar{display:flex;gap:8px;position:fixed;z-index:60;left:10px;right:10px;bottom:10px;padding:6px;border-radius:14px;background:rgba(31,23,18,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transform:translateY(130%);transition:transform .5s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar a{flex:1;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#fff}
+  .mbar a:first-child{background:rgba(255,255,255,.12)}
+  .mbar a:last-child{background:var(--orange)}
+  .ftr{padding-bottom:100px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 b,.hero__side,.rv,.offer__bar,.won,.won>*{transform:none!important;opacity:1!important}
+  .ink .w{opacity:1}
+  .marq{overflow-x:auto}
+}
+</style>
+<script defer src="https://portfolio-analytics.collinsabuduac.workers.dev/t.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 20 20"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" fill="currentColor"/></symbol>
+  <symbol id="check" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.2 2.6 2.6L14 7.4" fill="none" style="stroke:var(--tick,#fff)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="plus" viewBox="0 0 16 16"><path d="M8 1.5v13M1.5 8h13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="hdr__bar">
+    <a class="hdr__logo" href="#" aria-label="Silva Injury Law home">
+      <img class="lt" src="assets/img/logo-light.svg" alt="Silva Injury Law">
+      <img class="dk" src="assets/img/logo.svg" alt="" aria-hidden="true">
+    </a>
+    <nav aria-label="Main">
+      <a href="#areas">Practice Areas</a>
+      <a href="#results">Results</a>
+      <a href="#voices">Reviews</a>
+      <a href="#faq">FAQs</a>
+      <a href="#locations">Locations</a>
+      <a href="#">Español</a>
+    </nav>
+    <a class="hdr__tel" href="tel:2096000874"><i></i>209-600-0874</a>
+    <a class="btn btn--glass btn--sm" href="#contact">Free case review</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" aria-label="Silva Injury Law">
+  <img class="poster" src="assets/img/poster.jpg" alt="">
+  <video id="heroVid" src="assets/anthem.mp4" poster="assets/img/poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+  <button class="hero__sound" id="sound" aria-label="Turn sound on">
+    <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+    <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>
+  </button>
+  <div class="hero__in">
+    <div class="wrap hero__row">
+      <h1><span><b>We tell stories</b></span><span><b>that <em>win.</em></b></span></h1>
+      <div class="hero__side">
+        <p>At Silva Injury Law we aren't fighters; we're healers. By leading with light and joy rather than darkness and fear, we tell stories that capture hearts and win cases.</p>
+        <div class="hero__cta">
+          <a class="btn btn--dark" href="#contact"><span class="btn__t">Tell us your story</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+          <a class="btn btn--glass" href="tel:2096000874">Call 209-600-0874</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust__pills">
+      <span class="pill"><svg><use href="#check"/></svg>100% free consultation</span>
+      <span class="pill"><svg><use href="#check"/></svg>You pay nothing unless we win</span>
+      <span class="pill"><svg><use href="#check"/></svg>1K+ five-star Google reviews</span>
+    </div>
+    <ul class="awards" aria-label="Recognition">
+      <li><span class="awards__logo"><img src="assets/img/best-lawyers.png" alt="Best Lawyers: Ones to Watch"></span><span class="awards__cap">Best Lawyers</span></li>
+      <li><span class="awards__logo"><img src="assets/img/super-lawyers.png" alt="Super Lawyers" class="sl"></span><span class="awards__cap">Super Lawyers</span></li>
+      <li><span class="awards__logo"><img class="sq" src="assets/img/2026-Webby-Nominee-Silva-Injury-Law.png" alt="2026 Webby Award Nominee"></span><span class="awards__cap">2026 Webby Nominee</span></li>
+      <li><span class="awards__logo"><img class="sq" src="assets/img/MMDAF-Logo.png" alt="Multi-Million Dollar Advocates Forum"></span><span class="awards__cap">Multi-Million Dollar Advocates</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- STORY: floating cards + scroll ink -->
+<section class="story">
+  <div class="wrap">
+    <div class="story__in">
+      <div class="float" aria-hidden="true">
+        <div class="fsq fs1"><svg viewBox="0 0 48 48"><path d="M24 7v33M15 41h18M9 13h30"/><circle cx="24" cy="9" r="2.2"/><path d="M9 13 3.5 27M9 13l5.5 14M39 13l-5.5 14M39 13l5.5 14"/><path d="M3 27h12a6 5.5 0 0 1-12 0zM33 27h12a6 5.5 0 0 1-12 0z"/></svg></div>
+        <div class="fsq fs2"><svg viewBox="0 0 48 48"><g transform="translate(4 0)"><g transform="rotate(-45 20 18)"><rect x="8" y="9" width="24" height="11" rx="2.5"/><path d="M13.5 9v11M26.5 9v11"/><rect x="18" y="20" width="4" height="21" rx="2"/></g><rect x="2" y="36" width="22" height="6" rx="2"/></g></svg></div>
+        <div class="fsq fs3"><svg viewBox="0 0 48 48"><path d="M5 15 24 5l19 10z"/><path d="M8 15h32v4H8zM12 19v15M20 19v15M28 19v15M36 19v15M8 34h32v4H8zM5 42h38"/></svg></div>
+      </div>
+      <h2 class="h-m">We're a different kind of personal injury law firm</h2>
+      <div class="ink" id="ink">
+        <p>Serious injuries leave you feeling vulnerable and unsure where to turn.</p>
+        <p>In an industry often defined by fear, we choose to lead with joy. We handle the insurance companies, the paperwork and the deadlines, so you can focus on getting better.</p>
+        <p>Silva Injury Law provides compassionate advocacy to make you whole again.</p>
+        <p class="last">Physically, emotionally, and financially.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="impact" id="impact">
+  <div class="wrap">
+    <div class="impact__head">
+      <h2 class="h-l">The Silva<br>impact</h2>
+      <p>What the insurance company offered first, and what we won instead. Every case starts with a lowball offer. Yours doesn't have to end with one.</p>
+    </div>
+    <div class="impact__grid">
+      <div class="case c2">
+        <div class="offer"><div class="offer__l">First offers<b>$650,000</b></div><div class="offer__bar" style="--o:11.9%"></div></div>
+        <div class="won"><div class="won__x" data-x="8.4">0<small>×</small><span class="won__k">the first offer</span></div><div class="won__l"><b>$5.47M</b>jury verdict</div></div>
+        <div class="case__who"><b>Ricky Jones</b><span>Work injury</span></div>
+      </div>
+      <div class="case c3">
+        <div class="offer"><div class="offer__l">First offer<b>$7,500</b></div><div class="offer__bar" style="--o:1.7%"></div></div>
+        <div class="won"><div class="won__x" data-x="60">0<small>×</small><span class="won__k">the first offer</span></div><div class="won__l"><b>$450,000</b>settlement won</div></div>
+        <div class="case__who"><b>Luke L.</b><span>Dog bite</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results" id="results">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Case results</span><h2 class="h-l" style="margin-top:16px">We tell stories<br>that win</h2></div>
+      <a class="btn btn--dark" href="#"><span class="btn__t">See all results</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+    </div>
+    </div>
+  <div class="marq" id="marq" aria-label="Case results">
+    <div class="marq__track">
+      <div class="marq__set">
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Marlene P.</span></div><div class="res__n">$1.8<small>M</small></div><p class="res__d">$1,800,000 settlement following a rear-end collision.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Priscilla D.</span></div><div class="res__n">$1.73<small>M</small></div><p class="res__d">$1,730,000 settlement following a multi-vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Carlos Q.</span></div><div class="res__n">$1.1<small>M</small></div><p class="res__d">$1,100,000 settlement following a car accident in Merced.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Brittney C.</span></div><div class="res__n">$1.025<small>M</small></div><p class="res__d">$1,025,000 settlement following a serious car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Felix S.</span></div><div class="res__n">$1<small>M</small></div><p class="res__d">$1,000,000 settlement following a motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Mark V.</span></div><div class="res__n">$1<small>M</small></div><p class="res__d">$1,000,000 settlement following a rear-end motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Wrongful death</span><span>Jacqueline D.</span></div><div class="res__n">$1<small>M</small></div><p class="res__d">$1,000,000 settlement in a wrongful death case.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Refugio V.</span></div><div class="res__n">$997<small>K</small></div><p class="res__d">$997,077 settlement for back injuries from a car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Marcos M.</span></div><div class="res__n">$996.6<small>K</small></div><p class="res__d">$996,658 settlement following a serious car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Benjamin S.</span></div><div class="res__n">$994<small>K</small></div><p class="res__d">$993,972 settlement following a motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Joshua S.</span></div><div class="res__n">$985.5<small>K</small></div><p class="res__d">$985,487 settlement following a motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Wrongful death</span><span>Victor G.</span></div><div class="res__n">$961.5<small>K</small></div><p class="res__d">$961,500 settlement in a wrongful death case.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Michael M.</span></div><div class="res__n">$958<small>K</small></div><p class="res__d">$958,029 settlement following a car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Work injury</span><span>Francisco P.</span></div><div class="res__n">$950<small>K</small></div><p class="res__d">$950,000 settlement for a day laborer in Modesto, CA.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Other</span><span>Brayden M.</span></div><div class="res__n">$800<small>K</small></div><p class="res__d">$800,000 settlement for a minor who suffered serious burns.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Juan M.</span></div><div class="res__n">$750<small>K</small></div><p class="res__d">$750,000 settlement from a tractor-trailer collision.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Arman L.</span></div><div class="res__n">$750<small>K</small></div><p class="res__d">$750,000 settlement after two separate accidents.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Work injury</span><span>Thelma R.</span></div><div class="res__n">$745<small>K</small></div><p class="res__d">$745,000 settlement for back and neck injuries.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Michael B.</span></div><div class="res__n">$725<small>K</small></div><p class="res__d">$725,000 settlement following a car accident in Merced, CA.</p></article>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="disc">Past results do not guarantee a similar outcome in any future case.</p>
+  </div>
+</section>
+
+<!-- 3-STEP PATH -->
+<section class="path" id="how">
+  <div class="path__track" id="pathTrack"><div class="path__pin">
+  <div class="wrap path__grid">
+    <div class="path__intro rv">
+      <span class="tag">How we help</span>
+      <h2 class="h-l">Your 3-step<br>path to healing</h2>
+      <p class="lead">We understand that you are in the midst of one of the worst moments of your life.</p>
+      <p>An accident turns your life upside down, and the "legal process" usually just makes it feel colder. You shouldn't have to fight for your dignity while you're trying to heal.</p>
+      <p>We're here to take the weight of the paperwork and the legal maneuvering off your shoulders, so you can stop living in the "what-ifs" and start focusing on your recovery. We can help you. Here's how.</p>
+      <a class="btn btn--dark" href="#contact"><span class="btn__t">Tell us your story</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+    </div>
+    <div class="steps-track" id="stepsTrack">
+    <ol class="steps">
+      <li class="step on"><span class="step__n">1</span><div><h3>Reach out for a free consultation</h3><div class="step__b"><p>Connection starts with a conversation. Reach out 24/7 for a no-obligation consultation. We'll sit down, listen to what you've been through, and give you the honest, human advice you need.</p></div></div></li>
+      <li class="step"><span class="step__n">2</span><div><h3>Put your case in our hands</h3><div class="step__b"><p>If we're the right fit, we'll take it from here. We work on a contingency fee basis, meaning you pay nothing out of pocket. We invest in your case because we believe in your future.</p></div></div></li>
+      <li class="step"><span class="step__n">3</span><div><h3>Think about anything but the legal process</h3><div class="step__b"><p>While we're telling your story to the insurance companies and the courts, you focus on the work of getting better. We handle the darkness of the legal battle so you can heal.</p></div></div></li>
+    </ol>
+    </div>
+  </div>
+  </div></div>
+</section>
+
+<!-- PRACTICE AREAS -->
+<section class="areas" id="areas">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2 class="h-l">Practice areas</h2>
+      <a class="btn btn--dark" href="#"><span class="btn__t">All practice areas</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+    </div>
+    <div class="cards">
+      <a class="card rv" href="#"><img src="assets/img/car-accidents-1.jpg" alt="" loading="lazy"><h3>Car<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/california-truck-accident-lawyers-1-1.png" alt="" loading="lazy"><h3>Semi-truck<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/motorcycle-accidents-1.jpg" alt="" loading="lazy"><h3>Motorcycle<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/california-drunk-driving-accident-lawyers-1.jpg" alt="" loading="lazy"><h3>Drunk driving<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/dog-bites-1.jpg" alt="" loading="lazy"><h3>Dog<br>bites</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/premises-liability-1.jpg" alt="" loading="lazy"><h3>Premises<br>liability</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/sexual-assault-1.jpg" alt="" loading="lazy"><h3>Sexual assault<br>victims</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="assets/img/wrongful-death-1.jpg" alt="" loading="lazy"><h3>Wrongful<br>death</h3><span class="btn btn--light">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="voices" id="voices">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Client stories</span><h2 class="h-l" style="margin-top:16px">We're healers first</h2><p>In an industry often defined by fear, we choose to lead with joy. See how our different path has helped people like you heal.</p></div>
+      <div class="tnav"><button class="tnav__b" id="tPrev" type="button" aria-label="Previous stories"><svg viewBox="0 0 20 20"><path d="M17 10H4M9 4.5 3.5 10 9 15.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="tnav__b" id="tNext" type="button" aria-label="Next stories"><svg><use href="#arr"/></svg></button></div>
+    </div>
+    <div class="tstrip rv" id="tstrip">
+      <figure class="tv"><video src="assets/vid/rhonda.mp4" poster="assets/vid/rhonda-poster.jpg" playsinline preload="none"></video><button class="tv__play" type="button" aria-label="Play Rhonda's story"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Rhonda</b><span>Silva client</span></figcaption></figure>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>I went to them fearful and unknowing what to do in my circumstances, and they treated me as a human with kindness, compassion, and empathy from day one to the very end.</q><footer><b>Heather J.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <figure class="tv"><video src="assets/vid/martin.mp4" poster="assets/vid/martin-poster.jpg" playsinline preload="none"></video><button class="tv__play" type="button" aria-label="Play Martin Rose's story"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Martin Rose</b><span>"Like honesty"</span></figcaption></figure>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>From the very beginning, the team made me feel heard, supported, and genuinely cared for during a really stressful time in my life.</q><footer><b>Janel P.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <figure class="tv"><video src="assets/vid/ricky.mp4" poster="assets/vid/ricky-poster.jpg" playsinline preload="none"></video><button class="tv__play" type="button" aria-label="Play Ricky Jones's story"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Ricky Jones</b><span>"Felt like a dream"</span></figcaption></figure>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>From the moment I called Michael for guidance after our accident I felt like we were family.</q><footer><b>Lori F.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>The team at Silva Injury Law has been professional and great with our process! They have patience and understanding and worked with us throughout! Great team and positive attitudes!</q><footer><b>Cheng S.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+    </div>
+    <div class="voices__foot rv">
+      <div class="g-rate"><strong>1K+</strong><span>five-star Google reviews</span></div>
+      <a class="btn btn--soft" href="#">Read our Google reviews</a>
+    </div>
+    <p class="disc">Client testimonials reflect individual experiences and are not representative of all clients or outcomes.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="faq__head rv">
+      <span class="tag">FAQs</span>
+      <h2 class="h-l">Here to help</h2>
+    </div>
+    <div class="faq__list" id="faqList">
+      <div class="qa open"><button class="qa__h" aria-expanded="true">How much does it cost to hire Silva Injury Law?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>We work on a contingency fee basis, meaning you pay nothing upfront. We only get paid if we win your case.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Do you charge for a consultation?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>No, we offer free consultations to discuss your case and legal options.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">How do I know if I have a case?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>If you were injured due to someone else's negligence, you may have a case. Contact us for a free evaluation.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">How long do I have to file a personal injury claim in California?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>California's statute of limitations is generally two years from the date of the injury. Some cases may have different deadlines, so don't wait to seek legal advice.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Will I have to deal with the insurance company?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>No, we handle all communications and negotiations with insurance companies to ensure you get fair compensation.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">How long does a personal injury case take?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>Cases vary in length, from a few months for simple claims to a year or more for complex litigation. We work efficiently to get you the best outcome as quickly as possible.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Will my case go to trial?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>Most personal injury cases settle out of court, but if a fair settlement isn't offered, we are prepared to take your case to trial.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Can I still recover damages if I was partially at fault?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>Yes, California follows a comparative negligence rule, meaning you can still recover damages, but your percentage of fault may reduce your compensation.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locs" id="locations">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Locations</span><h2 class="h-l" style="margin-top:16px">18 offices.<br>One team.</h2></div>
+      <p class="locs__note">From Turlock to San Diego, and Provo, Utah. Meetings at offices marked "By appointment" are by appointment only.</p>
+    </div>
+    <div class="locs__grid rv">
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+2857+Geer+Road%2C+Suite+B+Turlock%2C+CA+95382" target="_blank" rel="noopener"><span class="loc__tag loc__tag--open">Office</span><b class="loc__city">Turlock</b><span class="loc__addr">2857 Geer Road, Suite B<br>Turlock, CA 95382</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+1170+W+Olive+Ave.+Suite+G7+Merced%2C+CA+95348" target="_blank" rel="noopener"><span class="loc__tag loc__tag--open">Office</span><b class="loc__city">Merced</b><span class="loc__addr">1170 W Olive Ave. Suite G7<br>Merced, CA 95348</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+215+W.+Franklin+St.%2C+Suite+212+Monterey%2C+CA+93940" target="_blank" rel="noopener"><span class="loc__tag loc__tag--open">Office</span><b class="loc__city">Monterey</b><span class="loc__addr">215 W. Franklin St., Suite 212<br>Monterey, CA 93940</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+515+13th+St.%2C+Suite+203+Modesto%2C+CA+95354" target="_blank" rel="noopener"><span class="loc__tag loc__tag--open">Office</span><b class="loc__city">Modesto</b><span class="loc__addr">515 13th St., Suite 203<br>Modesto, CA 95354</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+4241+Jutland+Dr.+%23309+San+Diego%2C+CA+92117" target="_blank" rel="noopener"><span class="loc__tag loc__tag--open">Office</span><b class="loc__city">San Diego</b><span class="loc__addr">4241 Jutland Dr. #309<br>San Diego, CA 92117</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+30+E+San+Joaquin+St.%2C+%23204-A+Salinas%2C+CA+93901" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Salinas</b><span class="loc__addr">30 E San Joaquin St., #204-A<br>Salinas, CA 93901</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+19947+1st+St.%2C+Suite+1+Hilmar%2C+CA+95324" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Hilmar</b><span class="loc__addr">19947 1st St., Suite 1<br>Hilmar, CA 95324</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+501+N+E+St%2C+Suite+G+Madera%2C+CA+93638" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Madera</b><span class="loc__addr">501 N E St, Suite G<br>Madera, CA 93638</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+903+Pacific+Ave+%23301+Santa+Cruz%2C+CA+95062" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Santa Cruz</b><span class="loc__addr">903 Pacific Ave #301<br>Santa Cruz, CA 95062</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+2440+Bert+Dr.+Bldg+100%2C+%23103+Hollister%2C+CA+95023" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Hollister</b><span class="loc__addr">2440 Bert Dr. Bldg 100, #103<br>Hollister, CA 95023</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+2014+Tulare+St%2C+%23418g+Fresno%2C+CA+93721" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Fresno</b><span class="loc__addr">2014 Tulare St, #418g<br>Fresno, CA 93721</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+346+East+F+St.+Oakdale%2C+CA+95361" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Oakdale</b><span class="loc__addr">346 East F St.<br>Oakdale, CA 95361</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+848+6th+St.+Unit+6+Los+Banos%2C+CA+93635" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Los Banos</b><span class="loc__addr">848 6th St. Unit 6<br>Los Banos, CA 93635</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+505+Montgomery+St%2C+%231059+San+Francisco%2C+CA+94111" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">San Francisco</b><span class="loc__addr">505 Montgomery St, #1059<br>San Francisco, CA 94111</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+3549+North+University+Ave+Suite+350+Provo%2C+UT+84604" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Provo</b><span class="loc__addr">3549 North University Ave Suite 350<br>Provo, UT 84604</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+979+Osos+St+Suite+A3+San+Luis+Obispo%2C+CA+93401" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">San Luis Obispo</b><span class="loc__addr">979 Osos St Suite A3<br>San Luis Obispo, CA 93401</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+5250+Claremont+Ave%2C+Suite+211+Stockton%2C+CA+95207" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Stockton</b><span class="loc__addr">5250 Claremont Ave, Suite 211<br>Stockton, CA 95207</span><span class="loc__dir">Get directions</span></a>
+      <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=Silva+Injury+Law+1300+W+Main+St.%2C+Ste+B1+Visalia%2C+CA+93291" target="_blank" rel="noopener"><span class="loc__tag">By appointment</span><b class="loc__city">Visalia</b><span class="loc__addr">1300 W Main St., Ste B1<br>Visalia, CA 93291</span><span class="loc__dir">Get directions</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONSULTATION -->
+<section class="consult" id="contact">
+  <div class="consult__box">
+    <div class="consult__side rv">
+      <span class="tag tag--ink">Free consultation</span>
+      <h2 class="h-l">Get an immediate consultation</h2>
+      <p>Book your 100% free, no-obligation consultation now. You pay nothing unless we win.</p>
+      <a class="consult__tel" href="tel:2096000874">209-600-0874</a>
+      <ul class="consult__pts">
+        <li><svg><use href="#check"/></svg>100% free, no obligation</li>
+        <li><svg><use href="#check"/></svg>You pay nothing unless we win</li>
+        <li><svg><use href="#check"/></svg>Se habla español</li>
+      </ul>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <div class="form__row">
+        <label><span>Name <em>Required</em></span><input name="name" required autocomplete="name"></label>
+        <label><span>Phone number <em>Required</em></span><input name="phone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label><span>Email <em>Required</em></span><input name="email" type="email" required autocomplete="email"></label>
+      <div class="form__row">
+        <label><span>What type of case do you have?</span><select name="type"><option value="" selected disabled>Choose one</option><option>Motor vehicle accident</option><option>Slip &amp; fall accident</option><option>Wrongful death</option><option>Sexual assault</option><option>Other (describe below)</option></select></label>
+        <label><span>When did the incident take place?</span><select name="when"><option value="" selected disabled>Choose one</option><option>Within the last week</option><option>Within the past month</option><option>1 to 3 months ago</option><option>3 to 6 months ago</option><option>Over 6 months ago</option></select></label>
+      </div>
+      <label><span>Anything else you'd like us to know? <em>Required</em></span><textarea name="msg" rows="4" maxlength="2000" required></textarea><small class="form__count"><b id="count">0</b> of 2000 max characters</small></label>
+      <label class="form__check"><input type="checkbox" name="sms"><span>By checking this box, I consent to receive SMS messages from Silva Injury Law related to conversations (external) at the phone number provided above. The SMS frequency may vary. Data rates may apply. For assistance, reply HELP. Reply STOP to opt out of receiving text messages. Please review our <a href="#">Privacy Policy</a> and <a href="#">Terms &amp; Conditions</a>.</span></label>
+      <button class="btn btn--dark form__go" type="submit"><span class="btn__t">Submit form</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></button>
+      <p class="form__ok" role="status">Thank you. A member of our team will call you shortly.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__top">
+      <div>
+        <img src="assets/img/logo.svg" alt="Silva Injury Law" width="170">
+        <p>Serious injuries leave you feeling vulnerable and unsure where to turn. Silva Injury Law provides compassionate advocacy to make you whole again – physically, emotionally, and financially.</p>
+      </div>
+      <div class="ftr__cols">
+        <div><b>Practice areas</b><a href="#">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="#">Motorcycle Accidents</a><a href="#">Wrongful Death</a></div>
+        <div><b>Firm</b><a href="#">Our Team</a><a href="#voices">Success Stories</a><a href="#">Articles</a><a href="#faq">FAQs</a></div>
+        <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="#locations">18 locations</a><a href="#">Español</a></div>
+      </div>
+    </div>
+    <div class="ftr__bot">
+      <span>© 2026 Silva Injury Law</span>
+      <nav><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Disclaimer</a><a href="#">Sitemap</a></nav>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="tel:2096000874"><svg width="18" height="18"><use href="#phone"/></svg>Call now</a>
+  <a href="#contact">Free case review</a>
+</div>
+
+<script>
+(() => {
+  const hdr = document.getElementById('hdr'), mbar = document.getElementById('mbar');
+  const hero = document.querySelector('.hero');
+
+  // sound toggle
+  const v = document.getElementById('heroVid'), snd = document.getElementById('sound');
+  snd.addEventListener('click', () => { v.muted = !v.muted; if (!v.muted) v.play(); snd.classList.toggle('is-on', !v.muted); snd.setAttribute('aria-label', v.muted ? 'Turn sound on' : 'Turn sound off'); });
+
+  // scroll-ink: split words
+  const ink = document.getElementById('ink');
+  ink.querySelectorAll('p').forEach(p => { p.innerHTML = p.textContent.trim().split(/\s+/).map(w => `<span class="w">${w}</span>`).join(' '); });
+  const words = [...ink.querySelectorAll('.w')];
+
+  // impact
+  const impact = document.getElementById('impact');
+  let counted = false;
+  const count = () => {
+    impact.querySelectorAll('.won__x').forEach(n => {
+      const to = parseFloat(n.dataset.x), dec = to % 1 ? 1 : 0, t0 = performance.now() + 900, d = 1500;
+      const step = t => { const p = Math.max(0, Math.min(1, (t - t0) / d)), e = 1 - Math.pow(1 - p, 3), val = p < 1 ? to * e : to;
+        n.firstChild.nodeValue = val.toFixed(dec); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    });
+  };
+
+  // steps: scroll-scrubbed accordion — the next step pushes the previous one closed
+  const pathEl = document.getElementById('how'), pTrack = document.getElementById('pathTrack'), pin = pTrack.firstElementChild;
+  const sTrack = document.getElementById('stepsTrack'), stepsEl = sTrack.querySelector('.steps'), stepEls = [...stepsEl.children];
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let seg = 0, trackEl = null, topPx = 0, target = 0, curP = 0, raf = 0, flat = false;
+  const ease = x => x * x * (3 - 2 * x);
+  const apply = p => stepEls.forEach((s, i) => { const o = flat ? 1 : Math.max(0, 1 - Math.abs(p - i)); s.style.setProperty('--o', o.toFixed(4)); s.classList.toggle('on', o > .5); });
+  const sizeSteps = () => {
+    stepEls.forEach(s => { const b = s.querySelector('.step__b'); s.style.setProperty('--h', b.firstElementChild.scrollHeight + 'px'); });
+    pTrack.style.height = sTrack.style.height = stepsEl.style.top = '';
+    flat = still; seg = Math.round(innerHeight * .5);
+    if (!flat) {
+      if (matchMedia('(max-width:720px)').matches) {
+        const sh = stepsEl.offsetHeight; topPx = Math.max(84, Math.round((innerHeight - sh) / 2));
+        stepsEl.style.top = topPx + 'px'; sTrack.style.height = (sh + seg * 2.4) + 'px'; trackEl = sTrack;
+      } else if (pin.firstElementChild.offsetHeight + 150 > innerHeight) flat = true;
+      else { topPx = 0; pTrack.style.height = (innerHeight + seg * 2.4) + 'px'; trackEl = pTrack; }
+    }
+    pathEl.classList.toggle('flat', flat); stepScroll(); curP = target; apply(curP);
+  };
+  const stepScroll = () => {
+    if (flat || !trackEl) return;
+    const raw = Math.min(2, Math.max(0, (topPx - trackEl.getBoundingClientRect().top) / seg - .2));
+    const k = Math.min(1, Math.floor(raw)), f = raw - k;
+    target = k + ease(Math.min(1, Math.max(0, (f - .2) / .6)));
+    if (!raf) raf = requestAnimationFrame(tick);
+  };
+  const tick = () => {
+    curP += (target - curP) * .14;
+    if (Math.abs(target - curP) < .0008) curP = target;
+    apply(curP); raf = curP === target ? 0 : requestAnimationFrame(tick);
+  };
+  stepEls.forEach((s, k) => s.addEventListener('click', () => {
+    if (flat || !trackEl) return;
+    scrollTo({ top: scrollY + trackEl.getBoundingClientRect().top - topPx + (k + .2 + .05) * seg, behavior: 'smooth' });
+  }));
+  sizeSteps(); addEventListener('resize', sizeSteps); addEventListener('load', sizeSteps);
+  document.fonts && document.fonts.ready.then(sizeSteps);
+
+  const onScroll = () => {
+    const y = scrollY, vh = innerHeight;
+    hdr.classList.toggle('solid', y > hero.offsetHeight - 90);
+    mbar.classList.toggle('show', y > vh * .6);
+    // ink progress: starts when block enters lower 85% of viewport, finishes at 35%
+    const r = ink.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (vh * .85 - r.top) / (r.height + vh * .5)));
+    const lit = Math.round(p * words.length);
+    words.forEach((w, i) => w.classList.toggle('on', i < lit));
+    stepScroll();
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in'); io.unobserve(e.target);
+    if (e.target === impact && !counted) { counted = true; count(); }
+  }), { threshold: .2, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+  io.observe(impact);
+
+  // consultation form
+  const form = document.getElementById('form'), cnt = document.getElementById('count');
+  form.msg.addEventListener('input', () => cnt.textContent = form.msg.value.length);
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let ok = true;
+    form.querySelectorAll('[required]').forEach(f => { const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value)); f.classList.toggle('bad', bad); if (bad && ok) { f.focus(); ok = false; } });
+    if (ok) form.classList.add('sent');
+  });
+  form.addEventListener('input', e => e.target.classList.remove('bad'));
+
+  // results marquee: duplicate the set for a seamless loop
+  const mset = document.querySelector('.marq__set');
+  const clone = mset.cloneNode(true); clone.setAttribute('aria-hidden', 'true'); mset.after(clone);
+
+  // testimonial strip arrows
+  const ts = document.getElementById('tstrip'), tp = document.getElementById('tPrev'), tn = document.getElementById('tNext');
+  const tStep = () => ts.querySelector('.tv').offsetWidth + 20;
+  tp.addEventListener('click', () => ts.scrollBy({ left: -tStep() }));
+  tn.addEventListener('click', () => ts.scrollBy({ left: tStep() }));
+  const tUpd = () => { tp.disabled = ts.scrollLeft < 4; tn.disabled = ts.scrollLeft + ts.clientWidth >= ts.scrollWidth - 4; };
+  ts.addEventListener('scroll', tUpd, { passive: true }); tUpd();
+
+  // testimonial videos: one plays at a time, with sound
+  const tvs = [...document.querySelectorAll('.tv')];
+  tvs.forEach(f => {
+    const v = f.querySelector('video');
+    f.querySelector('.tv__play').addEventListener('click', () => {
+      tvs.forEach(o => { if (o !== f) { o.querySelector('video').pause(); o.classList.remove('playing'); o.querySelector('video').controls = false; } });
+      v.controls = true; v.play(); f.classList.add('playing');
+    });
+    v.addEventListener('ended', () => { f.classList.remove('playing'); v.controls = false; v.load(); });
+  });
+
+  // faq
+  document.getElementById('faqList').addEventListener('click', e => {
+    const h = e.target.closest('.qa__h'); if (!h) return;
+    const qa = h.parentElement, open = !qa.classList.contains('open');
+    document.querySelectorAll('.qa.open').forEach(o => { o.classList.remove('open'); o.querySelector('.qa__h').setAttribute('aria-expanded', 'false'); });
+    if (open) { qa.classList.add('open'); h.setAttribute('aria-expanded', 'true'); }
+  });
+})();
+</script>
+</body>
+</html>
