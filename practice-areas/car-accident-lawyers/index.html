@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>California Car Accident Lawyers | Silva Injury Law</title>
+<meta name="description" content="A car accident can leave you injured and overwhelmed. Silva Injury Law handles everything so you can focus on healing and getting the compensation you deserve. Free consultation.">
+<link rel="icon" href="../../assets/img/logo.svg">
+<link rel="preload" href="../../assets/fonts/TestNational2Condensed-Bold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"National 2 Condensed";src:url(../../assets/fonts/TestNational2Condensed-Medium.otf) format("opentype");font-weight:500;font-display:swap}
+@font-face{font-family:"National 2 Condensed";src:url(../../assets/fonts/TestNational2Condensed-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"National 2 Condensed";src:url(../../assets/fonts/TestNational2Condensed-Extrabold.otf) format("opentype");font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(../../assets/fonts/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+
+:root{
+  --cream:#F6F2EA;      /* page */
+  --sand:#ECE5D8;       /* panels, faq items */
+  --sand-2:#E3DACA;
+  --ink:#1F1712;        /* text + dark buttons */
+  --ink-60:rgba(31,23,18,.62);
+  --ink-10:rgba(31,23,18,.08);
+  --orange:#E15B00;     /* logo orange */
+  --orange-hi:#FF7A1F;
+  --orange-dk:#C24E00;
+  --black:#14100D;
+  --line-l:rgba(255,255,255,.2);
+  --disp:"National 2 Condensed","Arial Narrow",sans-serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --peach:#F6D9C2;
+  --apricot:#F0B488;
+  --wrap:1320px;
+  --pad:clamp(20px,4vw,60px);
+  --ease:cubic-bezier(.22,.8,.24,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{font-family:var(--sans);font-weight:400;color:var(--ink);background:var(--cream);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:100%;max-width:calc(var(--wrap) + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+.h-xl,.h-l,.h-m{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:0;line-height:.92}
+.h-l{font-size:clamp(46px,calc(6.4vw - 4px),92px)}
+.h-m{font-size:clamp(42px,4.6vw,66px);line-height:.94}
+.tag{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:7px;background:var(--ink-10);font-size:11.5px;font-weight:500;letter-spacing:.13em;text-transform:uppercase}
+
+/* ── Buttons (Understory shape, Castle type) ───────── */
+.btn{position:relative;display:inline-flex;align-items:center;height:52px;padding:0 20px;border-radius:10px;font-family:var(--sans);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;line-height:1;white-space:nowrap;transition:background .3s var(--ease),color .3s var(--ease)}
+.btn--dark{background:var(--ink);color:#fff;padding-right:68px}
+.btn--dark .btn__ic{position:absolute;right:5px;top:5px;width:42px;height:42px;border-radius:7px;background:var(--orange);display:grid;place-items:center;overflow:hidden;transition:width .45s var(--ease),height .45s var(--ease),top .45s var(--ease),right .45s var(--ease),border-radius .45s var(--ease)}
+.btn__ic svg{width:18px;height:18px;transition:transform .45s var(--ease)}
+.btn--dark:hover .btn__ic{width:100%;height:100%;top:0;right:0;border-radius:10px}
+.btn--dark:hover .btn__ic svg{transform:translateX(2px)}
+.btn--dark .btn__t{position:relative;z-index:1;transition:color .35s var(--ease)}
+.btn--dark:hover .btn__t{color:#fff}
+.btn--dark:hover .btn__ic{justify-items:end;padding-right:17px}
+.btn--soft{background:var(--ink-10);color:var(--ink)}
+.btn--soft:hover{background:rgba(31,23,18,.14)}
+.btn--glass{background:rgba(255,255,255,.14);color:#fff;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.btn--glass:hover{background:rgba(255,255,255,.24)}
+.btn--light{background:#fff;color:var(--ink);height:42px;padding:0 20px;border-radius:999px}
+.btn--sm{height:42px}
+.btn--sm.btn--dark{padding-right:56px}
+.btn--sm .btn__ic{width:34px;height:34px;top:4px;right:4px;border-radius:6px}
+
+/* ── Header ─────────────────────────────────────────── */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;padding:14px var(--pad);transition:transform .5s var(--ease)}
+.hdr__bar{max-width:calc(var(--wrap) + 40px);margin:0 auto;height:68px;display:flex;align-items:center;gap:28px;padding:0 10px 0 20px;border-radius:16px;transition:background .4s var(--ease),box-shadow .4s var(--ease)}
+.hdr__logo{position:relative;width:150px;height:48px;flex:none}
+.hdr__logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .35s}
+.hdr__logo .dk{opacity:0}
+.hdr nav{display:flex;gap:28px;margin:0 auto;color:#fff;transition:color .35s}
+.hdr nav a,.hdr__tel{font-family:var(--sans);font-weight:600;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.hdr nav a{opacity:.9;transition:opacity .3s,color .3s}
+.hdr nav a:hover{opacity:1;color:var(--orange-hi)}
+.hdr__tel{color:#fff;transition:color .35s;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.hdr__tel i{width:8px;height:8px;border-radius:50%;background:#3fbf6a;box-shadow:0 0 0 4px rgba(63,191,106,.22)}
+.hdr.solid .hdr__bar{background:rgba(236,229,216,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.hdr.solid nav,.hdr.solid .hdr__tel{color:var(--ink)}
+.hdr.solid nav a:hover{color:var(--orange)}
+.hdr.solid .lt{opacity:0}.hdr.solid .dk{opacity:1}
+.hdr .btn--glass{transition:background .35s,color .35s}
+.hdr.solid .btn--glass{background:var(--ink);color:#fff}
+@media (max-width:1100px){.hdr nav{display:none}.hdr__tel{margin-left:auto}}
+@media (max-width:720px){.hdr{padding:10px 12px}.hdr__bar{height:60px;padding:0 6px 0 14px;gap:10px;justify-content:space-between}.hdr__logo{width:118px;height:40px}.hdr__tel{display:none}.hdr .btn--glass{padding:0 14px}}
+
+/* ── Hero (BMD) ─────────────────────────────────────── */
+.hero{position:relative;height:100svh;min-height:640px;color:#fff;overflow:hidden;background:#120d0a}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,13,10,.55) 0%,rgba(18,13,10,0) 22%,rgba(18,13,10,0) 45%,rgba(18,13,10,.78) 100%)}
+.hero__in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding-bottom:clamp(28px,4vw,52px)}
+.hero__row{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.hero h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(68px,11.5vw,184px);line-height:.84;letter-spacing:0;color:#FFF6EE}
+.hero h1 span{display:block;overflow:hidden}
+.hero h1 b{display:block;font-weight:inherit;transform:translateY(105%);animation:rise 1.3s cubic-bezier(.16,1,.3,1) forwards}
+.hero h1 span:nth-child(2) b{animation-delay:.12s}
+.hero h1 em{font-style:normal;color:var(--orange)}
+@keyframes rise{to{transform:none}}
+.hero__side{max-width:520px;padding-bottom:10px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.hero__side p{font-size:16px;line-height:1.6;color:rgba(255,246,238,.86);margin-bottom:22px}
+.hero__cta{display:flex;gap:10px;flex-wrap:nowrap}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero__sound{position:absolute;z-index:3;right:var(--pad);top:120px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);display:grid;place-items:center;color:#fff}
+.hero__sound svg{width:20px;height:20px}
+.hero__sound .on{display:none}.hero__sound.is-on .on{display:block}.hero__sound.is-on .off{display:none}
+
+/* ── Trust strip ────────────────────────────────────── */
+.trust{padding:44px 0 56px}
+.trust .wrap{display:flex;flex-direction:column;align-items:center;gap:32px}
+.trust__pills{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:9px;height:38px;padding:0 14px;border-radius:9px;background:var(--sand);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.pill svg{width:16px;height:16px;color:var(--orange)}
+.awards{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:960px;border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;background:var(--sand-2);gap:1px}
+.awards li{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:18px;padding:28px 18px 24px;background:var(--cream);text-align:center}
+.awards__logo{height:60px;display:grid;place-items:center}
+.awards img{height:30px;width:auto;max-width:100%;filter:grayscale(1) contrast(1.1);opacity:.85;mix-blend-mode:multiply}
+.awards img.sq{height:60px}
+.awards img.sl{height:24px}
+.awards__cap{font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60);line-height:1.4}
+
+/* ── Story / scroll-ink reveal (Understory) ─────────── */
+.story{position:relative;padding:150px 0 140px}
+.story__in{max-width:620px;margin:0 auto;position:relative}
+.float{position:relative;height:170px;margin-bottom:30px}
+.fsq{position:absolute;width:88px;height:88px;border-radius:18px;display:grid;place-items:center;background:#fff;color:#EA580C;box-shadow:0 1px 0 rgba(31,23,18,.04),0 18px 40px -18px rgba(31,23,18,.28);animation:bob 7s ease-in-out infinite;will-change:transform}
+.fsq svg{width:54px;height:54px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.fs1{left:calc(50% - 134px);top:58px;--r:-7deg;z-index:1;background:#EA580C;color:#fff;animation-delay:-1s}
+.fs2{left:calc(50% - 52px);top:16px;--r:5deg;z-index:2;animation-delay:-3.5s}
+.fs3{left:calc(50% + 24px);top:66px;--r:-4deg;z-index:3;background:#2B2420;color:#fff;animation-delay:-5s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-9px) rotate(var(--r))}}
+.story h2{margin-bottom:30px}
+.ink p{font-size:clamp(19px,1.6vw,22px);line-height:1.5;font-weight:500;margin-bottom:28px}
+.ink .w{color:var(--ink);opacity:.18;transition:opacity .25s linear}
+.ink .w.on{opacity:1}
+.ink .last{font-weight:700}
+
+/* ── Impact bars (Understory) ───────────────────────── */
+.impact{padding:40px 0 64px}
+.impact__head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;max-width:1040px;margin:0 auto 44px}
+.impact__head .h-l{font-size:clamp(40px,4.6vw,64px)}
+.impact__head p{color:var(--ink-60);font-size:16px;max-width:360px}
+.impact__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;max-width:1040px;margin:0 auto}
+.case{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);grid-template-rows:var(--tall,440px) auto;column-gap:8px;align-items:end}
+.case__who{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 2px 0;border-top:1px solid var(--ink-10)}
+.case__who b{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:26px;line-height:1}
+.case__who span{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60);white-space:nowrap}
+.offer{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.offer__l{font-size:13px;line-height:1.3;color:var(--ink-60);padding:0 2px 10px}
+.offer__l b{display:block;font-family:var(--disp);font-size:28px;line-height:1;margin-top:4px;font-weight:700;color:var(--ink)}
+.offer__bar,.won{border-radius:12px 12px 0 0;transform-origin:bottom;transform:scaleY(.0001);transition:transform 1.3s var(--ease)}
+.offer__bar{height:var(--o);min-height:8px;background:var(--ink-10)}
+.won{height:100%;padding:24px 18px;display:flex;flex-direction:column;justify-content:space-between;transition-delay:.25s}
+.won>*{opacity:0;transition:opacity .6s 1s}
+.impact.in .offer__bar,.impact.in .won{transform:none}
+.impact.in .won>*{opacity:1}
+.impact.in .case:nth-child(2) .offer__bar{transition-delay:.12s}.impact.in .case:nth-child(2) .won{transition-delay:.37s}
+.won__x{font-family:var(--disp);font-size:clamp(64px,6.4vw,96px);font-weight:800;line-height:.85}
+.won__x small{font-size:.5em;margin-left:2px}
+.won__k{display:block;font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-top:12px;opacity:.75}
+.won__l{font-size:14px;line-height:1.35}
+.won__l b{display:block;font-family:var(--disp);font-size:36px;line-height:1;font-weight:700;margin-bottom:6px}
+.c1 .won{background:var(--peach)}
+.c2 .won{background:var(--apricot)}
+.c3 .won{background:#EA580C;color:#fff}
+.impact__base{background:var(--sand);border-radius:28px 28px 0 0}
+
+/* ── Results rail ───────────────────────────────────── */
+.results{background:var(--sand);padding:90px 0 110px;margin-top:-1px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.sec-head p{max-width:460px;color:var(--ink-60);margin-top:16px}
+.marq{overflow:hidden;padding:4px 0 6px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marq__track{display:flex;width:max-content;animation:marq 150s linear infinite}
+.marq:hover .marq__track{animation-play-state:paused}
+.marq__set{display:flex;gap:14px;padding-right:14px}
+@keyframes marq{to{transform:translateX(-50%)}}
+.res{flex:none;width:300px;background:var(--cream);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:30px;min-height:240px;transition:transform .4s var(--ease),background .3s}
+.res__type{height:24px;display:inline-flex;align-items:center;padding:0 9px;border-radius:6px;background:var(--peach);color:#9A3E00;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.res:hover{transform:translateY(-4px);background:#fff}
+.res__t{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:500;color:var(--ink-60)}
+.res__n{font-family:var(--disp);font-size:clamp(52px,4.8vw,72px);font-weight:700;line-height:.9;margin-top:auto}
+.res__n small{font-size:.5em;font-weight:700;margin-left:2px}
+.res__d{font-size:15px;line-height:1.4;color:var(--ink-60);border-top:1px solid var(--sand-2);padding-top:14px}
+.disc{margin-top:22px;font-size:13px;color:var(--ink-60)}
+
+/* ── Practice areas (BMD region cards) ──────────────── */
+/* 3-step path */
+.path{background:var(--cream);padding:30px 0}
+.path__track{position:relative}
+.path__pin{position:sticky;top:0;min-height:100vh;display:flex;align-items:center;padding:96px 0 36px}
+.path__pin>.wrap{width:100%}
+.path__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:64px;align-items:center}
+.path__intro .h-l{margin:16px 0 24px}
+.path__intro p{color:var(--ink-60);max-width:470px;margin-bottom:14px}
+.path__intro p.lead{color:var(--ink);font-size:19px;line-height:1.45;font-weight:500}
+.path__intro .btn{margin-top:18px}
+.path.flat .path__pin{position:static;min-height:0;padding:80px 0}
+.steps-track{position:relative}
+.steps{list-style:none;display:flex;flex-direction:column;gap:18px}
+.step{--o:0;position:relative;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:var(--sand);border-radius:16px;padding:calc(20px + 10px * var(--o)) 30px calc(20px + 12px * var(--o));cursor:pointer}
+.step.on{cursor:default}
+.step:first-child{--o:1}
+.step:not(:last-child)::before,.step:not(:last-child)::after{content:"";position:absolute;top:calc(100% - 2px);height:22px;width:14px;background:linear-gradient(90deg,var(--sand-2),var(--sand) 35%,var(--sand) 65%,var(--sand-2))}
+.step:not(:last-child)::before{left:55px}
+.step:not(:last-child)::after{right:48px}
+.step>div{min-height:64px;display:flex;flex-direction:column;justify-content:center}
+.step__n{width:64px;height:64px;border-radius:12px;background:var(--sand-2);color:var(--ink);display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:40px;line-height:1;padding-top:3px;transition:background .45s var(--ease),color .45s var(--ease)}
+.step.on .step__n{background:#EA580C;color:#fff}
+.step h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:34px;line-height:.95;color:var(--ink-60);transition:color .45s var(--ease)}
+.step.on h3{color:var(--ink)}
+.step__b{height:calc(var(--h,0px) * var(--o));overflow:hidden}
+.step__b>p{padding-top:12px;color:var(--ink-60);opacity:calc(var(--o) * var(--o))}
+.areas{background:var(--peach);padding:100px 0 110px}
+.areas .h-l{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.card{position:relative;aspect-ratio:1/1;overflow:hidden;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.02);transition:transform 1s var(--ease)}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(24,16,11,.38);transition:background .5s var(--ease)}
+.card h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(36px,3.1vw,50px);line-height:.9}
+.card .btn{margin-top:22px}
+.card:hover img{transform:scale(1.08)}
+.card:hover::before{background:rgba(24,16,11,.55)}
+.card:hover .btn{background:var(--orange);color:#fff}
+
+/* ── Testimonials ───────────────────────────────────── */
+.voices{padding:120px 0}
+.tstrip{display:flex;align-items:stretch;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;margin-right:calc(-1 * var(--pad));padding-right:var(--pad)}
+.tstrip::-webkit-scrollbar{display:none}
+.tstrip{scroll-behavior:smooth}
+.tnav{display:flex;gap:8px}
+.tnav__b{width:52px;height:52px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background .3s,opacity .3s}
+.tnav__b:hover{background:var(--orange)}
+.tnav__b:disabled{opacity:.3;pointer-events:none}
+.tnav__b svg{width:20px;height:20px}
+.tv{position:relative;flex:none;width:clamp(300px,30vw,420px);aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:#1a1411;color:#fff;scroll-snap-align:start}
+.tv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tv::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(18,13,10,.78));transition:opacity .4s}
+.tv.playing::after,.tv.playing figcaption,.tv.playing .tv__play{opacity:0;pointer-events:none}
+.tv__play{position:absolute;z-index:2;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--orange);display:grid;place-items:center;transition:transform .4s var(--ease),opacity .3s}
+.tv__play svg{width:22px;height:22px;margin-left:4px}
+.tv:hover .tv__play{transform:scale(1.08)}
+.tv figcaption{position:absolute;z-index:2;left:22px;right:22px;bottom:20px;transition:opacity .3s}
+.tv figcaption b{display:block;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:30px;line-height:1}
+.tv figcaption span{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.tq{flex:none;width:clamp(240px,21vw,300px);border-radius:20px;background:var(--sand);padding:26px;display:flex;flex-direction:column;scroll-snap-align:start}
+.tq__mark{font-family:var(--disp);font-weight:800;font-size:180px;line-height:.78;color:var(--orange);height:92px;margin:-6px 0 10px -4px}
+.tq q{font-size:16px;line-height:1.55;font-weight:500;quotes:none}
+.tq footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:18px;border-top:1px solid var(--sand-2);font-size:14px}
+.tq footer b{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:30px;line-height:1}
+.stars{color:var(--orange);letter-spacing:2px;font-size:14px}
+.voices__foot{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:20px;flex-wrap:wrap}
+.g-rate{display:flex;align-items:center;gap:14px;font-size:16px;font-weight:500}
+.g-rate strong{font-family:var(--disp);font-size:48px;font-weight:700;line-height:1}
+
+/* ── FAQ (Understory) ───────────────────────────────── */
+.faq{padding:70px 0 130px}
+.faq__head{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;margin-bottom:56px}
+.faq__list{max-width:660px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.qa{background:var(--sand);border-radius:16px;padding:7px;transition:padding .4s var(--ease)}
+.qa.open{padding-bottom:18px}
+.qa__h{width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:52px;padding-left:11px;text-align:left;font-size:17px;font-weight:600;letter-spacing:-.3px;line-height:1.35}
+.qa__x{flex:none;width:52px;height:52px;border-radius:10px;background:var(--sand-2);display:grid;place-items:center;transition:background .3s}
+.qa__x svg{width:20px;height:20px;transition:transform .45s var(--ease)}
+.qa__h:hover .qa__x{background:#DBD0BD}
+.qa.open .qa__x svg{transform:rotate(45deg)}
+.qa__b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.qa.open .qa__b{grid-template-rows:1fr}
+.qa__b>div{overflow:hidden}
+.qa__b p{padding:16px 11px 0;font-size:15.5px;line-height:1.6;color:var(--ink)}
+
+/* ── Locations ──────────────────────────────────────── */
+.locs{padding:40px 0 120px}
+.locs__note{max-width:380px;color:var(--ink-60);font-size:15px}
+.locs__grid{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;background:var(--sand-2);gap:1px}
+.loc{position:relative;display:flex;flex-direction:column;gap:8px;min-height:212px;padding:20px 18px;background:var(--cream);transition:background .35s var(--ease)}
+.loc__tag{align-self:flex-start;height:22px;display:inline-flex;align-items:center;padding:0 8px;border-radius:6px;background:var(--ink-10);font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60)}
+.loc__tag--open{background:var(--peach);color:#9A3E00}
+.loc__city{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:32px;line-height:.92;margin-top:8px}
+.loc__addr{font-size:14px;line-height:1.45;color:var(--ink-60)}
+.loc__dir{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.loc__dir::after{content:"";width:16px;height:16px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 4.5 16.5 10 11 15.5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 4.5 16.5 10 11 15.5' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .4s var(--ease)}
+.loc:hover{background:#fff}
+.loc:hover .loc__dir{color:var(--orange)}
+.loc:hover .loc__dir::after{transform:translateX(4px)}
+
+/* ── Consultation ───────────────────────────────────── */
+.consult{padding:0 var(--pad) 14px}
+.consult__box{max-width:calc(var(--wrap) + 40px);margin:0 auto;border-radius:28px;background:#EA580C;color:#fff;padding:clamp(40px,5vw,72px);display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,5vw,80px);align-items:start}
+.consult__side{position:sticky;top:110px}
+.consult__side .h-l{margin:18px 0 20px;max-width:520px}
+.consult__side p{font-size:17px;font-weight:500;max-width:420px;color:#fff}
+.tag--ink{background:rgba(255,255,255,.22);color:#fff}
+.consult__tel{display:inline-block;margin:30px 0 26px;font-family:var(--disp);font-weight:700;font-size:clamp(46px,4.6vw,68px);line-height:1;transition:color .3s}
+.consult__tel{color:#fff}.consult__tel:hover{color:#FFE3CC}
+.consult__pts{list-style:none;display:flex;flex-direction:column;gap:10px}
+.consult__pts li{display:flex;align-items:center;gap:10px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.consult__pts li{color:#fff}.consult__pts svg{width:20px;height:20px;color:#22C55E;--tick:#fff}
+.form{background:var(--cream);color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px}
+.form__row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:flex;flex-direction:column;gap:7px}
+.form label>span{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.form label>span em{font-style:normal;font-weight:500;letter-spacing:.08em;color:var(--ink-60);margin-left:4px}
+.form input,.form select,.form textarea{font:inherit;font-size:15px;color:var(--ink);width:100%;min-height:50px;padding:12px 14px;border:1px solid transparent;border-radius:10px;background:var(--sand);outline:none;transition:border-color .25s,background .25s}
+.form select{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%231F1712' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:12px}
+.form textarea{resize:vertical;min-height:110px}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--ink);background:#fff}
+.form .bad{border-color:#C9381A;background:#FFF4EF}
+.form__count{align-self:flex-end;font-size:12px;color:var(--ink-60)}
+.form__check{flex-direction:row!important;align-items:flex-start;gap:12px!important}
+.form__check input{width:20px;min-height:0;height:20px;flex:none;margin-top:2px;accent-color:var(--orange);padding:0}
+.form__check span{font-size:12.5px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;line-height:1.5;color:var(--ink-60)}
+.form__check a{text-decoration:underline}
+.form__go{align-self:flex-start;margin-top:4px}
+.form__ok{display:none;padding:14px 16px;border-radius:10px;background:var(--peach);font-weight:600}
+.form.sent .form__ok{display:block}
+.form.sent .form__go{opacity:.4;pointer-events:none}
+.ftr__cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.ftr__cols b{display:block;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.ftr__cols a{display:block;padding:4px 0;color:var(--ink-60);transition:color .3s}
+.ftr__cols a:hover{color:var(--orange)}
+
+/* ── Footer ───────────────────────────────────────── */
+.ftr{padding:70px 0 40px;font-size:15px}
+.ftr__top{display:grid;grid-template-columns:1.3fr 2fr;gap:60px;padding-bottom:50px;border-bottom:1px solid var(--sand-2)}
+.ftr__top p{color:var(--ink-60);margin-top:18px;max-width:380px}
+.ftr__bot{display:flex;justify-content:space-between;gap:20px;padding-top:26px;color:var(--ink-60);font-size:14px;flex-wrap:wrap}
+.ftr__bot nav{display:flex;gap:22px;flex-wrap:wrap}
+
+/* ── Mobile call bar ────────────────────────────────── */
+.mbar{display:none}
+
+/* reveal */
+/* header reveal: each line rises out of its own mask */
+.split .ln{display:block;overflow:hidden;padding:.04em 0 .08em;margin:-.04em 0 -.08em}
+.split .ln__i{display:block;transform:translate3d(0,112%,0);transition:transform 1.25s cubic-bezier(.16,1,.3,1);will-change:transform}
+.split.in .ln__i{transform:none}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+    .locs__grid{grid-template-columns:repeat(3,1fr)}
+  .consult__box{grid-template-columns:1fr}
+  .consult__side{position:static}
+    .impact__grid{gap:16px}
+}
+@media (max-width:720px){
+  body{font-size:15px}
+  .hero{min-height:600px}
+  .hero__row{flex-direction:column;align-items:flex-start;gap:22px}
+  .hero h1{font-size:clamp(64px,19vw,92px)}
+  .hero__side{max-width:none}
+  .hero__cta{flex-wrap:wrap}
+  .hero__side p{font-size:15px}
+  .hero__sound{top:92px}
+  .hero__in{padding-bottom:36px}
+  .trust{padding:32px 0 40px}
+  .trust .wrap{gap:24px}
+  .trust__pills{flex-direction:column;align-items:center}
+  .awards{grid-template-columns:1fr 1fr}
+  .awards li{padding:20px 12px 16px;gap:12px}
+  .awards__logo{height:48px}
+  .awards img{height:22px}.awards img.sq{height:48px}.awards img.sl{height:18px}
+  .awards__cap{font-size:9.5px;letter-spacing:.1em}
+  .story{padding:100px 0 90px}
+  .story__in{padding:0 18px}
+  .story .h-m{font-size:34px}
+  .ink p{font-size:17px;margin-bottom:22px}
+  .float{margin-left:-6px;margin-right:-6px}
+  .float{height:150px}
+  .fsq{width:76px;height:76px;border-radius:16px}
+  .fsq svg{width:46px;height:46px}
+  .fs1{left:calc(50% - 116px);top:52px}.fs2{left:calc(50% - 45px);top:14px}.fs3{left:calc(50% + 20px);top:58px}
+  .impact__head{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:32px}
+  .impact__grid{grid-template-columns:1fr}
+  .impact__grid .c2{display:none}
+  .case{--tall:320px;column-gap:8px}
+  .won{padding:20px 16px}
+  .won__x{font-size:76px}
+  .won__l b{font-size:32px}
+  .offer__l b{font-size:24px}
+  .case__who b{font-size:22px}
+  .impact{padding-bottom:48px}
+  .b1{--h:200px}.b2{--h:262px}.b3{--h:360px}
+  .results,.areas{padding:72px 0 80px}
+  .sec-head{flex-direction:column;align-items:flex-start;margin-bottom:28px}
+    .res{width:260px;min-height:220px}
+  .path{padding:80px 0}
+  .path__pin{position:static;min-height:0;display:block;padding:0}
+  .path__grid{grid-template-columns:1fr;gap:0}
+  .steps-track{margin-top:22vh}
+  .steps{position:sticky;top:90px;gap:14px}
+  .path.flat .steps{position:static}
+  .path.flat .steps-track{margin-top:36px}
+  .step{gap:16px;padding:calc(14px + 6px * var(--o)) 16px calc(14px + 8px * var(--o))}
+  .step:not(:last-child)::before,.step:not(:last-child)::after{height:18px;width:12px}
+  .step:not(:last-child)::before{left:33px}
+  .step:not(:last-child)::after{right:32px}
+  .step>div{min-height:46px}
+  .step__n{width:46px;height:46px;font-size:30px;border-radius:10px}
+  .step h3{font-size:24px}
+  /* practice areas on phones: two cards per row */
+  .cards{grid-template-columns:1fr 1fr;gap:10px}
+  .card{padding:10px}
+  .card h3{font-size:25px}
+  .card .btn{margin-top:12px;height:32px;padding:0 12px;font-size:9.5px;letter-spacing:.12em}
+  .voices{padding:80px 0}
+  .tstrip{gap:14px}
+  .tv{width:82vw}
+  .tq{width:66vw}
+  .faq{padding:20px 0 90px}
+  .faq__head{margin-bottom:36px}
+  .qa__h{font-size:16px}
+  .qa__x{width:46px;height:46px}
+    .ftr__top{grid-template-columns:1fr;gap:34px}
+  .ftr__cols{grid-template-columns:1fr 1fr}
+  .locs{padding:20px 0 80px}
+  .locs__grid{grid-template-columns:1fr 1fr}
+  .loc{min-height:190px;padding:16px 14px}
+  .loc__city{font-size:27px}
+  .loc__addr{font-size:13px}
+  .consult{padding:0 10px 10px}
+  .consult__box{border-radius:22px;padding:40px 18px 18px}
+  .form{padding:20px 16px}
+  .form__row{grid-template-columns:1fr}
+  .form__go{align-self:stretch;justify-content:center}
+    .mbar{display:flex;gap:8px;position:fixed;z-index:60;left:10px;right:10px;bottom:10px;padding:6px;border-radius:14px;background:rgba(31,23,18,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transform:translateY(130%);transition:transform .5s var(--ease)}
+  .mbar.show{transform:none}
+  .mbar a{flex:1;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:var(--sans);font-weight:700;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#fff}
+  .mbar a:first-child{background:rgba(255,255,255,.12)}
+  .mbar a:last-child{background:var(--orange)}
+  .ftr{padding-bottom:100px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .split .ln__i,.hero h1 b,.hero__side,.rv,.offer__bar,.won,.won>*{transform:none!important;opacity:1!important}
+  .ink .w{opacity:1}
+  .marq{overflow-x:auto}
+}
+
+/* ══ Practice page ═══════════════════════════════════ */
+.hdr .hdr__bar{background:rgba(236,229,216,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.hdr nav,.hdr .hdr__tel{color:var(--ink)}
+.hdr nav a:hover{color:var(--orange)}
+.hdr .lt{opacity:0}.hdr .dk{opacity:1}
+.hdr .btn--glass{background:var(--ink);color:#fff}
+.hdr nav a.cur{color:var(--orange);opacity:1}
+
+/* hero (Litora layout, Lawency details) */
+.phero{padding:150px 0 72px}
+.phero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,5vw,88px);align-items:center}
+.crumbs{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-60)}
+.crumbs li{display:flex;align-items:center;gap:10px}
+.crumbs li+li::before{content:"/";color:rgba(31,23,18,.3)}
+.crumbs a{transition:color .3s}.crumbs a:hover{color:var(--orange)}
+.crumbs [aria-current]{color:var(--ink)}
+.phero h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(60px,7.6vw,118px);line-height:.86;margin:24px 0 28px}
+.phero h1 em{font-style:normal;color:#EA580C}
+.phero__lead{font-size:21px;line-height:1.4;font-weight:600;max-width:520px;margin-bottom:12px}
+.phero__p{font-size:17px;color:var(--ink-60);max-width:500px;margin-bottom:30px}
+.phero__cta{display:flex;gap:10px;flex-wrap:wrap}
+.ticks{list-style:none;display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px}
+.ticks li{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.ticks svg{width:18px;height:18px;color:#22C55E}
+.phero__media{position:relative}
+.pvid{position:relative;flex:none;width:100%;aspect-ratio:auto;scroll-snap-align:none;height:clamp(440px,calc(100svh - 250px),660px);border-radius:22px;overflow:hidden;background:#0d1a2b;color:#fff;isolation:isolate}
+.pvid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 30%;transition:transform 1.2s var(--ease)}
+.pvid:not(.playing):hover video{transform:scale(1.03)}
+.pvid.playing video{object-fit:contain;background:#000}
+.pvid::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,16,26,0) 50%,rgba(10,12,16,.72));transition:opacity .4s}
+.pvid .tv__play{width:84px;height:84px;margin:-42px 0 0 -42px}
+.pvid .tv__play svg{width:26px;height:26px}
+.pvid:hover .tv__play{transform:scale(1.08)}
+.pvid figcaption{position:absolute;z-index:2;left:26px;right:26px;bottom:24px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;transition:opacity .3s}
+.pvid figcaption b{display:block;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:36px;line-height:1}
+.pvid figcaption span{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.pvid figcaption i{font-style:normal;height:28px;display:inline-flex;align-items:center;padding:0 10px;border-radius:7px;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:11px;font-weight:700;letter-spacing:.12em}
+.pvid.playing::after,.pvid.playing figcaption,.pvid.playing .tv__play{opacity:0;pointer-events:none}
+.gbadge{position:absolute;z-index:3;left:-26px;bottom:92px;display:flex;align-items:center;gap:14px;padding:14px 18px 14px 14px;border-radius:16px;background:#fff;box-shadow:0 1px 0 rgba(31,23,18,.04),0 22px 44px -20px rgba(31,23,18,.35);--r:-3deg;animation:bob 7s ease-in-out infinite;transition:opacity .4s}
+.gbadge b{font-family:var(--disp);font-weight:800;font-size:44px;line-height:.9;color:#EA580C}
+.gbadge span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;line-height:1.4}
+.gbadge .stars{font-size:13px}
+.phero__media.on .gbadge{opacity:0;pointer-events:none}
+
+/* facts strip (Lawency) */
+.facts{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;background:var(--sand-2);gap:1px}
+.facts li{background:var(--cream);padding:24px 26px 26px;display:flex;flex-direction:column;gap:12px}
+.facts span{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-60)}
+.facts b{font-family:var(--disp);font-weight:700;font-size:clamp(46px,4.4vw,64px);line-height:.88}
+.facts b small{font-size:.55em;margin-left:2px}
+.facts p{font-size:14px;line-height:1.45;color:var(--ink-60)}
+
+/* three promises (Fostra value row) */
+.promise{padding:120px 0 40px}
+.promise__head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:54px}
+.promise__head p{max-width:420px;color:var(--ink-60);font-size:17px}
+.promise__grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.promise__grid li{background:var(--sand);border-radius:20px;padding:30px 30px 34px;display:flex;flex-direction:column}
+.picon{width:72px;height:72px;border-radius:16px;display:grid;place-items:center;background:#EA580C;color:#fff;margin-bottom:56px;box-shadow:0 16px 30px -18px rgba(234,88,12,.8)}
+.promise__grid li:nth-child(2) .picon{background:#fff;color:#EA580C;box-shadow:0 16px 30px -18px rgba(31,23,18,.35)}
+.promise__grid li:nth-child(3) .picon{background:#2B2420;color:#fff;box-shadow:0 16px 30px -18px rgba(31,23,18,.6)}
+.picon svg{width:40px;height:40px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.promise__grid h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:38px;line-height:.92;margin-bottom:14px}
+.promise__grid p{color:var(--ink-60);font-size:16px}
+
+/* feature rows (Understory) */
+.feat{padding:110px 0 30px}
+.frow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(40px,6vw,100px);align-items:center}
+.frow+.frow{margin-top:130px}
+.frow--flip .frow__media{order:-1}
+.frow__txt .h-l{margin:18px 0 26px}
+.frow__txt p{color:var(--ink-60);font-size:17px;margin-bottom:16px;max-width:540px}
+.frow__txt p.lead{color:var(--ink);font-size:20px;line-height:1.45;font-weight:500}
+.offices{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px;max-width:540px}
+.offices li{height:34px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;background:var(--sand);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.offices li a{display:flex;align-items:center;gap:8px}
+.offices li::before{content:"";width:6px;height:6px;border-radius:50%;background:#EA580C;margin-right:8px}
+.fmedia{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1/.92;background:var(--sand)}
+.fmedia>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:74% 40%}
+.team{position:absolute;left:18px;bottom:18px;right:18px;display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border-radius:16px;background:rgba(246,242,234,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.team__faces{display:flex;flex:none}
+.team__faces img{width:40px;height:40px;border-radius:50%;border:2px solid var(--cream);object-fit:cover}
+.team__faces img+img{margin-left:-10px}
+.team b{display:block;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+.team span{font-size:13.5px;color:var(--ink-60);line-height:1.35}
+/* Martin's result: video + offer vs won */
+.mres{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:14px;align-items:stretch}
+.mres .tv{width:auto;aspect-ratio:auto;min-height:520px;border-radius:22px}
+.mbars{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end;background:var(--sand);border-radius:22px;padding:20px 14px 0;position:relative}
+.mbars__top{position:absolute;left:18px;right:18px;top:20px}
+.mbars__top b{display:block;font-family:var(--disp);font-weight:800;font-size:64px;line-height:.85;color:#EA580C}
+.mbars__top span{display:block;font-size:10.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;line-height:1.4;margin-top:8px}
+.mbar-c{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.mbar-c i{display:block;border-radius:10px 10px 0 0;transform-origin:bottom;transform:scaleY(.0001);transition:transform 1.3s var(--ease)}
+.mbar-c.o i{height:calc(var(--h) * .69);background:rgba(31,23,18,.16)}
+.mbar-c.w i{height:var(--h);background:#EA580C;transition-delay:.25s}
+.mbar-c small{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-60);padding:0 2px 8px;line-height:1.3}
+.mbar-c small b{display:block;font-family:var(--disp);font-size:26px;letter-spacing:0;color:var(--ink);line-height:1;margin-top:3px}
+.mbars{--h:300px}
+.mbars.in .mbar-c i{transform:none}
+.case-note{font-size:13px;color:var(--ink-60);margin-top:14px}
+
+/* guide (Lawency 3-column) */
+.guide{padding:120px 0 60px}
+.guide__grid{display:grid;grid-template-columns:200px minmax(0,1fr) 330px;gap:clamp(32px,4vw,64px);align-items:start}
+.toc{position:sticky;top:116px}
+.toc b{display:block;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-60);margin:0 0 14px 14px}
+.toc a{display:block;padding:10px 14px;border-radius:10px;font-size:14px;font-weight:500;line-height:1.3;color:var(--ink-60);transition:background .35s var(--ease),color .35s}
+.toc a:hover{color:var(--ink)}
+.toc a.on{background:var(--sand);color:var(--ink);font-weight:600}
+.art{min-width:0}
+.art section{scroll-margin-top:110px}
+.art section+section{margin-top:96px}
+.art .h-m{margin:16px 0 26px;font-size:clamp(38px,3.8vw,56px)}
+.art p{font-size:17px;line-height:1.7;color:rgba(31,23,18,.78);margin-bottom:18px}
+.art p.lead{font-size:21px;line-height:1.5;color:var(--ink);font-weight:500}
+.art h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:30px;line-height:.95}
+.art .sub{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-60);margin:30px 0 14px}
+.stat3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;background:var(--sand-2);gap:1px;margin:30px 0 34px}
+.stat3 li{background:var(--cream);padding:22px 20px}
+.stat3 b{display:block;font-family:var(--disp);font-weight:700;font-size:54px;line-height:.9;color:#EA580C}
+.stat3 span{display:block;margin-top:10px;font-size:13.5px;line-height:1.45;color:var(--ink-60)}
+.roads{list-style:none;counter-reset:r;border:1px solid var(--sand-2);border-radius:18px;overflow:hidden;margin:6px 0 26px}
+.roads li{counter-increment:r;display:grid;grid-template-columns:44px 96px 1fr;align-items:center;gap:12px;padding:16px 20px;background:var(--cream);font-size:16px}
+.roads li+li{border-top:1px solid var(--sand-2)}
+.roads li::before{content:counter(r,decimal-leading-zero);font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--ink-60)}
+.roads b{font-family:var(--disp);font-weight:700;font-size:30px;line-height:1}
+.roads li:first-child{background:var(--peach)}
+.ntypes{list-style:none;display:flex;flex-direction:column;gap:12px;margin:8px 0 10px}
+.ntypes li{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:24px 26px;border:1px solid var(--sand-2);border-radius:18px;transition:background .35s var(--ease),border-color .35s}
+.ntypes li:hover{background:var(--sand);border-color:var(--sand)}
+.ntypes .n{width:46px;height:46px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:26px;padding-top:2px}
+.ntypes li:hover .n{background:#EA580C}
+.ntypes h3{margin:8px 0 12px}
+.ntypes p{font-size:16px;margin-bottom:10px}
+.ntypes p:last-child{margin-bottom:0}
+.inj{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 10px}
+.inj>div{background:var(--sand);border-radius:18px;padding:26px}
+.inj h3{margin-bottom:12px}
+.inj p{font-size:15.5px;line-height:1.6;margin:0}
+.inj ul{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.inj li,.checks li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.45}
+.inj li svg,.checks li svg{flex:none;width:20px;height:20px;color:#22C55E;margin-top:1px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 26px}
+.chips li{min-height:42px;display:inline-flex;align-items:center;gap:10px;padding:0 16px 0 8px;border-radius:10px;background:var(--sand);font-size:15px;font-weight:500}
+.chips li i{font-style:normal;width:28px;height:28px;border-radius:7px;background:var(--sand-2);display:grid;place-items:center;font-size:11px;font-weight:700}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:6px 0 28px;padding:24px;border-radius:18px;background:var(--sand)}
+.callout{border-left:3px solid #EA580C;padding:4px 0 4px 22px;margin:28px 0}
+.callout h3{margin-bottom:10px}
+.callout p{margin-bottom:12px}
+.help{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.help>div{border:1px solid var(--sand-2);border-radius:18px;padding:26px}
+.help h3{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.help h3 i{font-style:normal;flex:none;width:36px;height:36px;border-radius:9px;background:var(--peach);color:#9A3E00;display:grid;place-items:center;font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.04em}
+.help .chips{margin:12px 0 0}
+.help .chips li{min-height:36px;font-size:14px;padding:0 13px}
+.art .closer{background:var(--ink);color:#fff;border-radius:22px;padding:clamp(28px,4vw,44px)}
+.art .closer .h-m{margin-top:0;color:#fff}
+.art .closer p{color:rgba(255,255,255,.78)}
+.art .closer .btn--dark{background:#fff;color:var(--ink)}
+.art .closer .btn--dark:hover .btn__t{color:#fff}
+.art .closer__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.art .closer .btn--glass{background:rgba(255,255,255,.12)}
+/* sticky CTA (Lawency / Fostra) */
+.side{position:sticky;top:116px;display:flex;flex-direction:column;gap:14px}
+.ccard{background:#EA580C;color:#fff;border-radius:22px;padding:28px}
+.ccard .tag{background:rgba(255,255,255,.22);color:#fff}
+.ccard h2{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:40px;line-height:.92;margin:18px 0 14px}
+.ccard p{font-size:15px;line-height:1.55;margin-bottom:22px}
+.ccard .btn{width:100%}
+.ccard hr{border:0;border-top:1px solid rgba(255,255,255,.28);margin:24px 0 18px}
+.ccard small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.ccard a.tel{display:block;font-family:var(--disp);font-weight:700;font-size:44px;line-height:1;margin-top:6px;transition:color .3s}
+.ccard a.tel:hover{color:#FFE3CC}
+.rcard{border:1px solid var(--sand-2);border-radius:22px;padding:24px 26px}
+.rcard__top{display:flex;align-items:center;gap:14px;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--sand-2)}
+.rcard__top b{font-family:var(--disp);font-weight:700;font-size:52px;line-height:.9}
+.rcard__top span{font-size:13px;line-height:1.4;color:var(--ink-60)}
+.rcard__top .stars{color:var(--orange)}
+.rcard ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.rcard li{display:flex;gap:10px;font-size:14.5px;line-height:1.45}
+.rcard li svg{flex:none;width:20px;height:20px;color:#22C55E}
+
+/* philosophy statement */
+.creed{padding:40px var(--pad) 0}
+.creed__box{max-width:calc(var(--wrap) + 40px);margin:0 auto;border-radius:28px;background:var(--peach);padding:clamp(56px,8vw,120px) clamp(24px,5vw,80px);text-align:center;position:relative;overflow:hidden}
+.creed__box .h-l{max-width:900px;margin:18px auto 26px}
+.creed__box>p{max-width:620px;margin:0 auto;font-size:18px;line-height:1.6}
+.creed__q{max-width:860px;margin:64px auto 0;padding-top:52px;border-top:1px solid rgba(31,23,18,.14)}
+.creed__q .tq__mark{display:block;height:84px;margin:0 auto 6px;font-size:170px}
+.creed__q q{display:block;quotes:none;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(32px,3.4vw,50px);line-height:1}
+.creed__q cite{display:block;margin-top:24px;font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+
+/* voices */
+.tq--wide{width:clamp(300px,36vw,520px);background:var(--ink);color:#fff}
+.tq--wide q{font-size:19px;line-height:1.5}
+.tq--wide footer{border-top-color:rgba(255,255,255,.16)}
+.tq--wide footer span:not(.stars){font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+
+/* blog */
+.posts{padding:20px 0 120px}
+.posts__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post{background:var(--sand);border-radius:20px;padding:26px;min-height:300px;display:flex;flex-direction:column;transition:background .35s var(--ease),transform .45s var(--ease)}
+.post h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:34px;line-height:.94;margin:auto 0 24px}
+.post .tag{align-self:flex-start;background:var(--sand-2)}
+.post__go{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding-top:16px;border-top:1px solid var(--sand-2)}
+.post__go svg{width:16px;height:16px;transition:transform .4s var(--ease)}
+.post:hover{background:#fff;transform:translateY(-4px)}
+.post:hover .post__go{color:var(--orange)}
+.post:hover .post__go svg{transform:translateX(4px)}
+
+.areas--rel .cards .card{aspect-ratio:1/1.05}
+
+@media (max-width:1200px){
+  .guide__grid{grid-template-columns:minmax(0,1fr) 300px}
+  .toc{display:none}
+}
+@media (max-width:1100px){
+  .phero__grid{grid-template-columns:1fr}
+  .phero{padding-top:130px}
+  .pvid{height:auto;aspect-ratio:16/11}
+  .gbadge{left:auto;right:18px;bottom:auto;top:18px}
+  .frow,.frow--flip{grid-template-columns:1fr}
+  .frow--flip .frow__media{order:0}
+  .guide__grid{grid-template-columns:1fr}
+  .side{position:static}
+  .promise__grid{grid-template-columns:1fr}
+  .picon{margin-bottom:34px}
+}
+@media (max-width:720px){
+  .phero{padding:104px 0 48px}
+  .crumbs{font-size:10px;gap:8px}.crumbs li{gap:8px}
+  .phero h1{font-size:clamp(54px,16vw,78px);margin:18px 0 22px}
+  .phero__lead{font-size:18px}
+  .phero__p{font-size:15.5px;margin-bottom:24px}
+  .phero__cta .btn{flex:1 1 auto;justify-content:center}
+  .phero__cta .btn--dark{justify-content:flex-start}
+  .ticks{flex-direction:column;gap:10px}
+  .pvid{height:auto;aspect-ratio:4/4.4;border-radius:18px}
+  .pvid figcaption{left:18px;right:18px;bottom:18px}
+  .pvid figcaption b{font-size:30px}
+  .gbadge{top:14px;right:14px;padding:10px 14px 10px 10px;gap:10px}
+  .gbadge b{font-size:34px}
+  .gbadge span{font-size:9.5px}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts li{padding:18px 16px 20px;gap:10px}
+  .facts b{font-size:44px}
+  .facts p{font-size:13px}
+  .promise{padding:80px 0 20px}
+  .promise__head{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:32px}
+  .promise__grid{gap:12px}
+  .promise__grid li{padding:22px 22px 26px}
+  .picon{width:60px;height:60px;border-radius:14px;margin-bottom:28px}
+  .picon svg{width:34px;height:34px}
+  .promise__grid h3{font-size:32px}
+  .feat{padding:80px 0 10px}
+  .frow+.frow{margin-top:90px}
+  .frow{gap:34px}
+  .frow__txt p{font-size:16px}
+  .frow__txt p.lead{font-size:18px}
+  .fmedia{aspect-ratio:1/1.05;border-radius:18px}
+  .team span{font-size:12.5px}
+  .mres{grid-template-columns:1fr 132px;gap:8px}
+  .mres .tv{min-height:400px;border-radius:18px}
+  .mbars{--h:230px;border-radius:18px;padding:14px 8px 0;gap:6px}
+  .mbars__top{left:12px;right:10px;top:14px}
+  .mbars__top b{font-size:46px}
+  .mbars__top span{font-size:9px}
+  .mbar-c small{font-size:8.5px}
+  .mbar-c small b{font-size:19px}
+  .guide{padding:80px 0 40px}
+  .art section+section{margin-top:72px}
+  .art .h-m{font-size:38px}
+  .art p{font-size:16px}
+  .art p.lead{font-size:18px}
+  .art h3{font-size:26px}
+  .stat3{grid-template-columns:1fr}
+  .stat3 li{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:12px;padding:16px 18px}
+  .stat3 b{font-size:44px}.stat3 span{margin:0}
+  .roads li{grid-template-columns:30px 64px 1fr;padding:14px 16px;font-size:14.5px;gap:8px}
+  .roads b{font-size:24px}
+  .ntypes li{grid-template-columns:1fr;gap:14px;padding:20px}
+  .inj{grid-template-columns:1fr}
+  .inj>div{padding:22px}
+  .checks{grid-template-columns:1fr;padding:20px}
+  .help>div{padding:20px}
+  .help h3{font-size:24px}
+  .ccard{padding:24px 20px}
+  .ccard h2{font-size:36px}
+  .creed{padding:20px 10px 0}
+  .creed__box{border-radius:22px;text-align:left}
+  .creed__box>p{font-size:16px}
+  .creed__q{margin-top:44px;padding-top:36px}
+  .creed__q .tq__mark{margin:0 0 6px -4px}
+  .tq--wide{width:84vw}
+  .tq--wide q{font-size:17px}
+  .posts{padding:10px 0 80px}
+  .posts__grid{grid-template-columns:1fr;gap:12px}
+  .post{min-height:220px;padding:22px}
+  .post h3{font-size:30px}
+}
+</style>
+<script defer src="https://portfolio-analytics.collinsabuduac.workers.dev/t.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 20 20"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z" fill="currentColor"/></symbol>
+  <symbol id="check" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="m6 10.2 2.6 2.6L14 7.4" fill="none" style="stroke:var(--tick,#fff)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="plus" viewBox="0 0 16 16"><path d="M8 1.5v13M1.5 8h13" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  <symbol id="play" viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></symbol>
+</svg>
+
+<header class="hdr solid" id="hdr">
+  <div class="hdr__bar">
+    <a class="hdr__logo" href="../../" aria-label="Silva Injury Law home">
+      <img class="lt" src="../../assets/img/logo-light.svg" alt="Silva Injury Law">
+      <img class="dk" src="../../assets/img/logo.svg" alt="" aria-hidden="true">
+    </a>
+    <nav aria-label="Main">
+      <a class="cur" href="../../#areas">Practice Areas</a>
+      <a href="../../#results">Results</a>
+      <a href="../../#voices">Reviews</a>
+      <a href="../../#faq">FAQs</a>
+      <a href="../../#locations">Locations</a>
+      <a href="#">Español</a>
+    </nav>
+    <a class="hdr__tel" href="tel:2096000874"><i></i>209-600-0874</a>
+    <a class="btn btn--glass btn--sm" href="#contact">Free case review</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="phero">
+  <div class="wrap phero__grid">
+    <div class="phero__txt">
+      <nav aria-label="Breadcrumb"><ol class="crumbs">
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../#areas">Practice areas</a></li>
+        <li><span aria-current="page">Car accidents</span></li>
+      </ol></nav>
+      <h1 class="h-xl">California <em>car accident</em> lawyers</h1>
+      <p class="phero__lead">Justice and compensation for car accident victims.</p>
+      <p class="phero__p">A car accident can leave you injured and overwhelmed. Our law firm handles everything so you can focus on healing and getting the compensation you deserve.</p>
+      <div class="phero__cta">
+        <a class="btn btn--dark" href="#contact"><span class="btn__t">Free case review</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+        <a class="btn btn--soft" href="tel:2096000874">Call 209-600-0874</a>
+      </div>
+      <ul class="ticks">
+        <li><svg><use href="#check"/></svg>100% free consultation</li>
+        <li><svg><use href="#check"/></svg>You pay nothing unless we win</li>
+        <li><svg><use href="#check"/></svg>Se habla español</li>
+      </ul>
+    </div>
+    <div class="phero__media" id="pmedia">
+      <figure class="pvid tv" id="pvid">
+        <video src="../../assets/vid/walker-car.mp4" poster="../../assets/vid/walker-car-poster.jpg" playsinline preload="metadata"></video>
+        <button class="tv__play" type="button" aria-label="Play Walker Jensen's video"><svg><use href="#play"/></svg></button>
+        <figcaption><div><b>Walker Jensen</b><span>Attorney, Silva Injury Law</span></div><i>0:23</i></figcaption>
+      </figure>
+      <div class="gbadge" aria-label="1K+ five-star Google reviews"><b>1K+</b><div><span class="stars" aria-hidden="true">★★★★★</span><span>Five-star<br>Google reviews</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FACTS -->
+<section class="wrap" aria-label="At a glance">
+  <ul class="facts rv">
+    <li><span>Rear-end car accident</span><b>$1.8<small>M</small></b><p>Settlement won for Marlene P. after a rear-end collision.</p></li>
+    <li><span>Upfront cost</span><b>$0</b><p>You pay nothing unless we win your case.</p></li>
+    <li><span>Client reviews</span><b>1K+</b><p>Five-star Google reviews from people we've helped.</p></li>
+    <li><span>Offices</span><b>18</b><p>Across California, from Turlock to San Diego.</p></li>
+  </ul>
+</section>
+
+<!-- PROMISES -->
+<section class="promise">
+  <div class="wrap">
+    <div class="promise__head">
+      <div><span class="tag">Why it feels different</span><h2 class="h-l" style="margin-top:16px">You heal.<br>We handle the rest.</h2></div>
+      <p>Our law firm handles everything so you can focus on healing and getting the compensation you deserve.</p>
+    </div>
+    <ul class="promise__grid">
+      <li class="rv"><span class="picon"><svg viewBox="0 0 48 48"><path d="M24 40S8.5 31.2 8.5 20.4A8.4 8.4 0 0 1 24 15.6a8.4 8.4 0 0 1 15.5 4.8C39.5 31.2 24 40 24 40Z"/></svg></span><h3>Total peace<br>of mind</h3><p>Feel confident knowing your case is in experienced hands, so you can focus entirely on healing.</p></li>
+      <li class="rv"><span class="picon"><svg viewBox="0 0 48 48"><path d="M4 25.5 12.5 34 30 15.5M22.5 33l1 1L41 15.5"/></svg></span><h3>Everything<br>done for you</h3><p>We handle every aspect of your case, from referrals to the best doctors to paperwork and negotiations.</p></li>
+      <li class="rv"><span class="picon"><svg viewBox="0 0 48 48"><rect x="5" y="13" width="38" height="23" rx="3.5"/><circle cx="24" cy="24.5" r="5.5"/><path d="M11.5 20v9M36.5 20v9"/></svg></span><h3>Full financial<br>recovery</h3><p>Our mission is to make you whole again by recovering compensation for all your losses: medical bills, lost wages, and more.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FEATURE ROWS -->
+<section class="feat">
+  <div class="wrap">
+    <div class="frow">
+      <div class="frow__txt rv">
+        <span class="tag">Why Silva Injury Law</span>
+        <h2 class="h-l">On your side, anywhere in California</h2>
+        <p class="lead">Silva Injury Law represents clients throughout California who have suffered injuries in different types of car accidents.</p>
+        <p>We pride ourselves on fighting for the rights of all clients so that they have the opportunity to recover compensation to cover their losses. We operate offices in the following areas:</p>
+        <ul class="offices">
+          <li>Turlock</li><li>Merced</li><li>Modesto</li><li>Monterey</li><li>Hollister</li><li>Salinas</li><li>Watsonville</li><li>Stockton</li>
+        </ul>
+        <p>We will take on any case, no matter how serious the injury or how small the policy limit is on the insurance policy. Our team consists of experienced trial attorneys who are always ready to take your fight to court.</p>
+      </div>
+      <div class="frow__media rv">
+        <div class="fmedia">
+          <img src="../../assets/img/client.jpg" alt="A Silva Injury Law client smiling in the firm's office" loading="lazy">
+          <div class="team">
+            <div class="team__faces"><img src="../../assets/img/Attorney-Michael-Joe-Silva-small.png" alt=""><img src="../../assets/img/Attorney-Cassidy-Jensen.png" alt=""><img src="../../assets/img/Attorney-Tanner-Combs.png" alt=""><img src="../../assets/img/matt-k-small.png" alt=""></div>
+            <div><b>Experienced trial attorneys</b><span>Always ready to take your fight to court.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="frow frow--flip" id="martin">
+      <div class="frow__txt rv">
+        <span class="tag">Case story</span>
+        <h2 class="h-l">We get results for car accident victims</h2>
+        <p class="lead">Martin Rose suffered a torn rotator cuff in a rear-end crash on Highway 99. A distracted driver caused the accident.</p>
+        <p>He recovered fully from the torn rotator cuff and secured $110,000 for his injury. Silva Injury Law fought on his behalf to secure a settlement that was 45 percent higher than the initial offer from the negligent party's insurance company.</p>
+        <p>This is only one of many examples of how we fight for our clients. Reach out to learn how we might fight for you and your injury claim.</p>
+        <a class="btn btn--dark" href="#contact" style="margin-top:12px"><span class="btn__t">Tell us your story</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+      </div>
+      <div class="frow__media rv">
+        <div class="mres">
+          <figure class="tv"><video src="../../assets/vid/martin.mp4" poster="../../assets/vid/martin-poster.jpg" playsinline preload="none"></video><button class="tv__play" type="button" aria-label="Play Martin Rose's story"><svg><use href="#play"/></svg></button><figcaption><b>Martin Rose</b><span>Rear-end crash, Highway 99</span></figcaption></figure>
+          <div class="mbars" id="mbars" aria-label="Settlement was 45 percent higher than the first offer">
+            <div class="mbars__top"><b>+45%</b><span>above the insurer's first offer</span></div>
+            <div class="mbar-c o"><small>First<br>offer</small><i></i></div>
+            <div class="mbar-c w"><small>Won<b>$110K</b></small><i></i></div>
+          </div>
+        </div>
+        <p class="case-note">Past results do not guarantee a similar outcome in any future case.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results" id="results" style="margin-top:110px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Recent results</span><h2 class="h-l" style="margin-top:16px">Car accident<br>results</h2></div>
+      <a class="btn btn--dark" href="https://silvainjurylaw.com/success-stories/" target="_blank" rel="noopener"><span class="btn__t">See all results</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+    </div>
+  </div>
+  <div class="marq" id="marq" aria-label="Car accident case results">
+    <div class="marq__track">
+      <div class="marq__set">
+        <article class="res"><div class="res__t"><span class="res__type">Rear-end</span><span>Marlene P.</span></div><div class="res__n">$1.8<small>M</small></div><p class="res__d">$1,800,000 settlement following a rear-end collision.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Multi-vehicle</span><span>Priscilla D.</span></div><div class="res__n">$1.73<small>M</small></div><p class="res__d">$1,730,000 settlement following a multi-vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Carlos Q.</span></div><div class="res__n">$1.1<small>M</small></div><p class="res__d">$1,100,000 settlement following a car accident in Merced.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Brittney C.</span></div><div class="res__n">$1.025<small>M</small></div><p class="res__d">$1,025,000 settlement following a serious car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Felix S.</span></div><div class="res__n">$1<small>M</small></div><p class="res__d">$1,000,000 settlement following a motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Rear-end</span><span>Mark V.</span></div><div class="res__n">$1<small>M</small></div><p class="res__d">$1,000,000 settlement following a rear-end motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Refugio V.</span></div><div class="res__n">$997<small>K</small></div><p class="res__d">$997,077 settlement for back injuries from a car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Marcos M.</span></div><div class="res__n">$996.6<small>K</small></div><p class="res__d">$996,658 settlement following a serious car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Benjamin S.</span></div><div class="res__n">$994<small>K</small></div><p class="res__d">$993,972 settlement following a motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Joshua S.</span></div><div class="res__n">$985.5<small>K</small></div><p class="res__d">$985,487 settlement following a motor vehicle accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Michael M.</span></div><div class="res__n">$958<small>K</small></div><p class="res__d">$958,029 settlement following a car accident.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Tractor-trailer</span><span>Juan M.</span></div><div class="res__n">$750<small>K</small></div><p class="res__d">$750,000 settlement from a tractor-trailer collision.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Arman L.</span></div><div class="res__n">$750<small>K</small></div><p class="res__d">$750,000 settlement after two separate accidents.</p></article>
+        <article class="res"><div class="res__t"><span class="res__type">Car accident</span><span>Michael B.</span></div><div class="res__n">$725<small>K</small></div><p class="res__d">$725,000 settlement following a car accident in Merced, CA.</p></article>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="disc">Past results do not guarantee or predict a similar outcome. Each case is unique and results depend on the specific facts and circumstances involved.</p>
+  </div>
+</section>
+
+<!-- GUIDE -->
+<section class="guide" id="guide">
+  <div class="wrap guide__grid">
+    <nav class="toc" id="toc" aria-label="On this page">
+      <b>On this page</b>
+      <a href="#overview">Overview</a>
+      <a href="#statistics">California crash statistics</a>
+      <a href="#types">Common types of crashes</a>
+      <a href="#injuries">Serious injuries</a>
+      <a href="#liability">Who is liable</a>
+      <a href="#compensation">Compensation</a>
+      <a href="#help">How a lawyer helps</a>
+    </nav>
+
+    <article class="art">
+      <section id="overview">
+        <span class="tag">Overview</span>
+        <h2 class="h-m">After a crash, a lot happens fast</h2>
+        <p class="lead">The roads of California are some of the most congested in the country, yet accidents still happen that leave victims seriously injured.</p>
+        <p>You might be following all traffic laws and driving defensively when another driver's mistake causes a sudden and life-changing collision.</p>
+        <p>Finding yourself with injuries from a car accident is stressful and scary. No matter how minor or serious the crash, a lot happens in the moments and days following that can determine your legal course of action.</p>
+        <p>You deserve compensation for your losses when you have suffered an injury in an accident, and someone else was to blame. Call the California car accident attorneys at Silva Injury Law to discuss your injuries and build a case against the negligent party. Case evaluations are always free, so never wait to learn about your rights and options.</p>
+      </section>
+
+      <section id="statistics">
+        <span class="tag">By the numbers</span>
+        <h2 class="h-m">California car accident statistics</h2>
+        <ul class="stat3">
+          <li><b>3,500</b><span>Average traffic fatalities a year in California over the past five years.</span></li>
+          <li><b>4,100+</b><span>Traffic deaths in California last year, a significant increase.</span></li>
+          <li><b>9,288</b><span>People who died in drunk driving crashes across the state over the last decade.</span></li>
+        </ul>
+        <p>Fatal car accidents change your family's life in an instant. Whether you lost your spouse, parent, child, sibling, grandparent, or any other family member, your life will never be the same again.</p>
+        <p class="sub">Some of the deadliest roads in California</p>
+        <ol class="roads">
+          <li><b>I-15</b><span>Cajon Junction to Hesperia</span></li>
+          <li><b>I-80</b><span>Emeryville to Albany</span></li>
+          <li><b>I-80</b><span>El Cerrito to Pinole</span></li>
+          <li><b>I-5</b><span>Del Paso Rd. to Railyards Blvd.</span></li>
+          <li><b>I-215</b><span>Grand Terrace through San Bernardino</span></li>
+        </ol>
+        <p>A study of car accidents found that I-15 between exits 138 and 129 was the most dangerous stretch of road in the whole state. There was a high rate of fatal crashes over a span of 4.5 miles. There are many other stretches of road with similar risks, and further, accidents can happen on any road at any time.</p>
+        <p>When you or a loved one suffers an injury in an accident, you should talk to an experienced California car accident attorney from Silva Injury Law.</p>
+      </section>
+
+      <section id="types">
+        <span class="tag">Types of crashes</span>
+        <h2 class="h-m">Most common types of car accidents</h2>
+        <p>Various types of car accidents might occur and cause injuries in California. No matter what type of crash causes your injuries, you deserve compensation for your losses from liable parties.</p>
+        <ol class="ntypes">
+          <li><span class="n">1</span><div><h3>Rear-end car crashes</h3><p>Even though many people might think rear-end crashes do not cause many injuries, they can be some of the most serious crashes in California. Even a low-speed rear-end collision can lead to serious head, neck, and back injuries, including whiplash.</p></div></li>
+          <li><span class="n">2</span><div><h3>Head-on car accidents</h3><p>A head-on car accident is one of the worst crashes you can be in, often leading to traumatic brain injuries, paralysis, and even death. Head-on crashes happen because of high speed, distractions, impairment, aggressive driving, and more.</p></div></li>
+          <li><span class="n">3</span><div><h3>Sideswipe car crashes</h3><p>A sideswipe accident occurs when one car scrapes the side of another, often during improper lane changes. A sideswipe car crash often results in vehicle rollovers.</p><p>If your vehicle rolled over in a sideswipe crash, you might have suffered serious injuries, including broken bones, TBI, spinal cord damage, nerve damage, and more.</p></div></li>
+          <li><span class="n">4</span><div><h3>Drunk driving accidents</h3><p>Drunk driving accidents destroy families throughout California. Over the last decade, 9,288 people died in drunk driving crashes across the state.</p><p>Every driver should know that driving under the influence (DUI) is not only criminal conduct but also highly dangerous to others. Still, people continue to drive after having too much to drink. Even if a driver faces criminal DUI charges, accident victims need to take civil action to seek compensation from the driver.</p></div></li>
+          <li><span class="n">5</span><div><h3>Distracted driving crashes</h3><p>Distracted drivers can be just as dangerous to others in California as impaired drivers.</p><p>Distractions include cell phone use, changing radio stations, talking to passengers, reading an email, texting, eating, getting dressed, shaving, applying makeup, and anything else that takes hands off the wheel or prevents the driver from focusing on the task of driving. While checking a text might seem minor compared to other traffic violations, it can lead to life-altering injuries or death.</p></div></li>
+        </ol>
+      </section>
+
+      <section id="injuries">
+        <span class="tag">Injuries</span>
+        <h2 class="h-m">Many crashes cause serious injuries</h2>
+        <p>Even accidents that occur at slow speeds can lead to serious injuries. Victims of car accidents can suffer from catastrophic injuries or even death. If you or a loved one has suffered a serious injury in a car accident, you deserve compensation for your losses. An experienced California car accident attorney from Silva Injury Law can fight to protect your rights after a crash.</p>
+        <p>The following are some injuries that might result in a car accident claim.</p>
+        <div class="inj">
+          <div><h3>Traumatic brain injuries</h3><p>A traumatic brain injury (TBI) can change your life in an instant. You might even need assistance eating, getting dressed, running errands, cleaning the house, and performing other daily tasks. A TBI can also keep you from working, which can deprive you of income. Some TBI victims can never return to the life they once lived.</p></div>
+          <div><h3>Amputation</h3><p>A serious crash can lead to amputation, either during the collision or in the hospital after the fact. Suffering an amputation can also require you to have assistance at home if you can no longer use an arm or a leg. You might also require a prosthetic device or a wheelchair. This is also a mentally traumatic injury.</p></div>
+          <div><h3>Spinal cord injuries and paralysis</h3><p>Victims of car accidents often suffer spinal cord injuries. These injuries can range from damaged nerves to slipped discs to total paralysis. Many spinal injury victims require surgery and extensive physical therapy. Paralysis can prevent you from working or engaging in your usual activities ever again.</p></div>
+          <div><h3>Death</h3><p>If your loved one died due to a car accident in California, you might be eligible to file a wrongful death claim. These people can file wrongful death claims:</p>
+            <ul><li><svg><use href="#check"/></svg>Surviving spouse or domestic partner</li><li><svg><use href="#check"/></svg>Surviving children</li><li><svg><use href="#check"/></svg>Surviving grandchildren of any deceased child of the decedent</li></ul></div>
+        </div>
+      </section>
+
+      <section id="liability">
+        <span class="tag">Liability</span>
+        <h2 class="h-m">Who is liable for your accident and injuries?</h2>
+        <p>Car accident liability is not always cut and dry. Multiple parties can be accountable for a crash, which is why it is best to talk to a California car accident lawyer about the matter. They can investigate the crash and identify all of the possible parties that can be liable for your injuries.</p>
+        <p class="sub">Possible liable parties include</p>
+        <ul class="chips">
+          <li><i>1</i>The other driver(s)</li><li><i>2</i>Vehicle manufacturers</li><li><i>3</i>Shippers of goods (if a truck was involved)</li><li><i>4</i>Trucking companies</li><li><i>5</i>The vehicle owner</li><li><i>6</i>The employer of the driver</li><li><i>7</i>A government entity</li>
+        </ul>
+        <p>If your lawyer can identify multiple liable parties in a car accident, you can legally hold all of them responsible for the crash. You might need to file multiple claims with multiple insurance companies, and you might have to apply different principles of legal liability. Any lawsuit you file will name all parties as co-defendants, all of whom can defend against your claims.</p>
+        <p>You want a California car accident lawyer who will handle such complex situations for you.</p>
+      </section>
+
+      <section id="compensation">
+        <span class="tag">Compensation</span>
+        <h2 class="h-m">Seeking the compensation you deserve under California law</h2>
+        <p>Victims of California car accidents can seek compensation for their injuries from the at-fault driver's auto insurance company. If unsatisfied with the settlement offer, a California car accident attorney at Silva Injury Law will take your case to trial.</p>
+        <p class="sub">Damages you can seek after a car accident</p>
+        <ul class="checks">
+          <li><svg><use href="#check"/></svg>Pain and suffering</li><li><svg><use href="#check"/></svg>Medical expenses</li><li><svg><use href="#check"/></svg>Rehabilitative costs</li><li><svg><use href="#check"/></svg>Repairs to your home to make it handicap accessible</li><li><svg><use href="#check"/></svg>Lost income (current and future)</li><li><svg><use href="#check"/></svg>Loss of consortium</li><li><svg><use href="#check"/></svg>Loss of enjoyment of life</li>
+        </ul>
+        <p>You can also receive punitive damages. Punitive damages awards specifically punish the negligent party because of egregious actions. Not every car accident case will include punitive damages, which are entirely up to the judge presiding over your case.</p>
+        <div class="callout">
+          <h3>Wrongful death compensation</h3>
+          <p>If your loved one died from a California car accident and you fall into any of the three categories mentioned earlier, you can file a claim for wrongful death. A wrongful death lawsuit can help you recover compensation for:</p>
+          <ul class="chips" style="margin-bottom:0"><li><i>1</i>Loss of the decedent's income</li><li><i>2</i>Loss of future earning capacity</li><li><i>3</i>Funeral and burial expenses</li><li><i>4</i>Medical expenses leading up to the decedent's death</li></ul>
+        </div>
+        <div class="callout">
+          <h3>What you can use your compensation for</h3>
+          <p>You can use the compensation you receive following a car accident as you see fit, but you should use it for medical expenses and any other bills you receive from the crash. If the award is large, you can use the money to renovate your home so that it is handicap accessible or even buy a new home that is a rancher, so you do not have two floors.</p>
+        </div>
+      </section>
+
+      <section id="help">
+        <span class="tag">How we help</span>
+        <h2 class="h-m">How a California car accident lawyer will help</h2>
+        <p>You are likely scared and unsure of what to do when injured in a car accident, especially if you have never been in an accident before. Know that our California car accident attorneys at Silva Injury Law are here to walk you through the legal process, protect your rights, and ensure that you receive proper compensation for your losses.</p>
+        <div class="help">
+          <div><h3><i>01</i>Secure evidence on your behalf</h3><p>One of the most important ways a car accident lawyer can help your case is to secure evidence that proves who was at fault in the crash. Evidence a lawyer will look to collect includes:</p>
+            <ul class="chips"><li>Security camera footage</li><li>Video footage from witness cell phones</li><li>Eyewitness testimony</li><li>Police reports</li><li>Accident reconstruction reports</li><li>Medical records</li><li>Weather reports</li><li>Photos from the crash scene</li></ul></div>
+          <div><h3><i>02</i>Handle all communications</h3><p style="margin:0">Nothing is more stressful than having to talk to other lawyers and insurance adjusters when trying to focus on recovering from your car accident injuries. Our car accident attorneys will handle all communications about the case for you. This task includes talking to the insurer or lawyer for the at-fault party, writing demand letters, negotiating with the insurance company, and filing all required paperwork.</p></div>
+          <div><h3><i>03</i>Take your case to trial</h3><p style="margin:0">The car accident attorneys at Silva Injury Law are experienced trial lawyers, so we do not shy away from taking cases to court. We are always ready to bring a case to court, especially when we know the insurance company is lowballing you with their settlement offers. We will help you prepare for depositions, cross-examination, and how to handle yourself in court should your case wind up going to trial.</p></div>
+          <div><h3><i>04</i>Secure expert witnesses for trial</h3><p>An expert witness can help drive the success of your claim if it goes to trial. A California car accident lawyer can secure these professionals as expert witnesses:</p>
+            <ul class="chips"><li>Doctors</li><li>Engineers</li><li>Auto mechanics</li><li>Vehicle manufacturers</li><li>Accident reconstructionists</li></ul></div>
+        </div>
+      </section>
+
+      <section id="consult-today">
+        <div class="closer">
+          <h2 class="h-m">Consult with our California car accident attorneys today</h2>
+          <p>If you or a loved one has suffered an injury in a car accident, you deserve compensation for your losses. An experienced California car accident attorney from Silva Injury Law can examine your case, talk to witnesses, collect evidence, and build a case in your favor.</p>
+          <p>Call our office or submit our contact form for your free initial consultation with a member of our team today.</p>
+          <div class="closer__cta">
+            <a class="btn btn--dark" href="#contact"><span class="btn__t">Free case review</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+            <a class="btn btn--glass" href="tel:2096000874">Call 209-600-0874</a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <aside class="side">
+      <div class="ccard">
+        <span class="tag">Free review</span>
+        <h2>Talk to a car accident lawyer today</h2>
+        <p>Book your 100% free, no-obligation consultation now. You pay nothing unless we win.</p>
+        <a class="btn btn--dark" href="#contact"><span class="btn__t">Start my free review</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+        <hr>
+        <small>Or call 24/7</small>
+        <a class="tel" href="tel:2096000874">209-600-0874</a>
+      </div>
+      <div class="rcard">
+        <div class="rcard__top"><b>1K+</b><span><span class="stars">★★★★★</span><br>five-star Google reviews</span></div>
+        <ul>
+          <li><svg><use href="#check"/></svg>Experienced trial attorneys, always ready for court</li>
+          <li><svg><use href="#check"/></svg>Referrals to the best doctors, paperwork and negotiations handled</li>
+          <li><svg><use href="#check"/></svg>Any case, no matter how small the policy limit</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- PHILOSOPHY -->
+<section class="creed">
+  <div class="creed__box">
+    <span class="tag">Our philosophy</span>
+    <h2 class="h-l">Promoting healing through compassionate advocacy</h2>
+    <p>We believe that our duty goes beyond achieving large monetary awards for our clients. We strive first to be decent human beings who seek not to stir up fights, but to solve problems.</p>
+    <blockquote class="creed__q rv">
+      <span class="tq__mark" aria-hidden="true">&ldquo;</span>
+      <q>As a peacemaker, the lawyer has a superior opportunity of being a good man. There will still be enough business.</q>
+      <cite>Abraham Lincoln</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="voices" id="voices">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Client stories</span><h2 class="h-l" style="margin-top:16px">In their words</h2><p>People who called us after a crash, and how it felt to have Silva on their side.</p></div>
+      <div class="tnav"><button class="tnav__b" id="tPrev" type="button" aria-label="Previous reviews"><svg viewBox="0 0 20 20"><path d="M17 10H4M9 4.5 3.5 10 9 15.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="tnav__b" id="tNext" type="button" aria-label="Next reviews"><svg><use href="#arr"/></svg></button></div>
+    </div>
+    <div class="tstrip rv" id="tstrip">
+      <blockquote class="tq tq--wide"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>I cannot say enough good things about Silva Injury Law. Everyone starting with the front desk were very professional, honest and hardworking. Michael and his team worked diligently to make sure everything went as quickly and as smooth as possible. Silva Injury Law genuinely care about their clients and I would highly recommend them.</q><footer><span>Silva client</span><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>They were the best advocates for me and the process felt smooth the whole way through.</q><footer><b>Tanisha M.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>They made sure all of my doctor's appointments were taken care of and that I had the best care.</q><footer><b>Azsah R.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>Most sincere thanks to the Silva Injury Law team for guiding me through this very difficult process.</q><footer><b>Brandi P.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>From the moment I called Michael for guidance after our accident I felt like we were family.</q><footer><b>Lori F.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>The whole team makes you feel informed and confident.</q><footer><b>Debbie M.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+      <blockquote class="tq"><span class="tq__mark" aria-hidden="true">&ldquo;</span><q>My attorney was exceptionally knowledgeable, so kind with my children and explained the process so well.</q><footer><b>Tiffany M.</b><span class="stars" aria-label="5 stars">★★★★★</span></footer></blockquote>
+    </div>
+    <div class="voices__foot rv">
+      <div class="g-rate"><strong>1K+</strong><span>five-star Google reviews</span></div>
+      <a class="btn btn--soft" href="#">Read our Google reviews</a>
+    </div>
+    <p class="disc">Client testimonials reflect individual experiences and are not representative of all clients or outcomes.</p>
+  </div>
+</section>
+
+<!-- CASES WE CAN HANDLE -->
+<section class="areas areas--rel" id="areas">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><h2 class="h-l">Cases we can handle</h2><p>No matter what, you deserve a team that understands your situation and tells your story to protect your future.</p></div>
+      <a class="btn btn--dark" href="../../#areas"><span class="btn__t">All practice areas</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+    </div>
+    <div class="cards">
+      <a class="card rv" href="#"><img src="../../assets/img/california-truck-accident-lawyers-1-1.png" alt="" loading="lazy"><h3>Semi-truck<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="../../assets/img/motorcycle-accidents-1.jpg" alt="" loading="lazy"><h3>Motorcycle<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="../../assets/img/california-drunk-driving-accident-lawyers-1.jpg" alt="" loading="lazy"><h3>Drunk driving<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="#"><img src="../../assets/img/wrongful-death-1.jpg" alt="" loading="lazy"><h3>Wrongful<br>death</h3><span class="btn btn--light">Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq" style="padding-top:120px">
+  <div class="wrap">
+    <div class="faq__head rv">
+      <span class="tag">FAQs</span>
+      <h2 class="h-l">Questions after a crash</h2>
+    </div>
+    <div class="faq__list" id="faqList">
+      <div class="qa open"><button class="qa__h" aria-expanded="true">How long do I have to file a personal injury claim in California?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>California's statute of limitations is generally two years from the date of the injury. Some cases may have different deadlines, so don't wait to seek legal advice.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Can I still recover damages if I was partially at fault?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>Yes, California follows a comparative negligence rule, meaning you can still recover damages, but your percentage of fault may reduce your compensation.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Will I have to deal with the insurance company?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>No, we handle all communications and negotiations with insurance companies to ensure you get fair compensation.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">How much does it cost to hire Silva Injury Law?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>We work on a contingency fee basis, meaning you pay nothing upfront. We only get paid if we win your case.</p></div></div></div>
+      <div class="qa"><button class="qa__h" aria-expanded="false">Will my case go to trial?<span class="qa__x"><svg><use href="#plus"/></svg></span></button><div class="qa__b"><div><p>Most personal injury cases settle out of court, but if a fair settlement isn't offered, we are prepared to take your case to trial.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="posts">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Resources</span><h2 class="h-l" style="margin-top:16px">Get answers from our blog</h2><p>At Silva Injury Law, we believe that knowledge is power. Our blog and resource center are designed to equip you with the information you need to navigate your personal injury case with confidence.</p></div>
+      <a class="btn btn--dark" href="https://silvainjurylaw.com/articles/" target="_blank" rel="noopener"><span class="btn__t">View all</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a>
+    </div>
+    <div class="posts__grid">
+      <a class="post rv" href="https://silvainjurylaw.com/backing-up-car-accident-fault-california/" target="_blank" rel="noopener"><span class="tag">Fault</span><h3>Who is at fault in a car accident when backing up is involved in California?</h3><span class="post__go">Read more<svg><use href="#arr"/></svg></span></a>
+      <a class="post rv" href="https://silvainjurylaw.com/average-settlement-broken-bone-car-accident/" target="_blank" rel="noopener"><span class="tag">Settlements</span><h3>Average settlement for a broken bone in a car accident</h3><span class="post__go">Read more<svg><use href="#arr"/></svg></span></a>
+      <a class="post rv" href="https://silvainjurylaw.com/causes-of-rear-end-collisions/" target="_blank" rel="noopener"><span class="tag">Rear-end</span><h3>5 common causes of rear-end collisions</h3><span class="post__go">Read more<svg><use href="#arr"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONSULTATION -->
+<section class="consult" id="contact">
+  <div class="consult__box">
+    <div class="consult__side rv">
+      <span class="tag tag--ink">Free consultation</span>
+      <h2 class="h-l">Get an immediate consultation</h2>
+      <p>Book your 100% free, no-obligation consultation now. You pay nothing unless we win.</p>
+      <a class="consult__tel" href="tel:2096000874">209-600-0874</a>
+      <ul class="consult__pts">
+        <li><svg><use href="#check"/></svg>100% free, no obligation</li>
+        <li><svg><use href="#check"/></svg>You pay nothing unless we win</li>
+        <li><svg><use href="#check"/></svg>Se habla español</li>
+      </ul>
+    </div>
+    <form class="form rv" id="form" novalidate>
+      <div class="form__row">
+        <label><span>Name <em>Required</em></span><input name="name" required autocomplete="name"></label>
+        <label><span>Phone number <em>Required</em></span><input name="phone" type="tel" required autocomplete="tel"></label>
+      </div>
+      <label><span>Email <em>Required</em></span><input name="email" type="email" required autocomplete="email"></label>
+      <div class="form__row">
+        <label><span>What type of case do you have?</span><select name="type"><option value="" disabled>Choose one</option><option selected>Motor vehicle accident</option><option>Slip &amp; fall accident</option><option>Wrongful death</option><option>Sexual assault</option><option>Other (describe below)</option></select></label>
+        <label><span>When did the incident take place?</span><select name="when"><option value="" selected disabled>Choose one</option><option>Within the last week</option><option>Within the past month</option><option>1 to 3 months ago</option><option>3 to 6 months ago</option><option>Over 6 months ago</option></select></label>
+      </div>
+      <label><span>Anything else you'd like us to know? <em>Required</em></span><textarea name="msg" rows="4" maxlength="2000" required></textarea><small class="form__count"><b id="count">0</b> of 2000 max characters</small></label>
+      <label class="form__check"><input type="checkbox" name="sms"><span>By checking this box, I consent to receive SMS messages from Silva Injury Law related to conversations (external) at the phone number provided above. The SMS frequency may vary. Data rates may apply. For assistance, reply HELP. Reply STOP to opt out of receiving text messages. Please review our <a href="#">Privacy Policy</a> and <a href="#">Terms &amp; Conditions</a>.</span></label>
+      <button class="btn btn--dark form__go" type="submit"><span class="btn__t">Submit form</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></button>
+      <p class="form__ok" role="status">Thank you. A member of our team will call you shortly.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__top">
+      <div>
+        <img src="../../assets/img/logo.svg" alt="Silva Injury Law" width="170">
+        <p>Serious injuries leave you feeling vulnerable and unsure where to turn. Silva Injury Law provides compassionate advocacy to make you whole again – physically, emotionally, and financially.</p>
+      </div>
+      <div class="ftr__cols">
+        <div><b>Practice areas</b><a href="./">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="#">Motorcycle Accidents</a><a href="#">Wrongful Death</a></div>
+        <div><b>Firm</b><a href="#">Our Team</a><a href="../../#voices">Success Stories</a><a href="#">Articles</a><a href="../../#faq">FAQs</a></div>
+        <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="../../#locations">18 locations</a><a href="#">Español</a></div>
+      </div>
+    </div>
+    <div class="ftr__bot">
+      <span>© 2026 Silva Injury Law</span>
+      <nav><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Disclaimer</a><a href="#">Sitemap</a></nav>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a href="tel:2096000874"><svg width="18" height="18"><use href="#phone"/></svg>Call now</a>
+  <a href="#contact">Free case review</a>
+</div>
+
+<script>
+(() => {
+  const mbar = document.getElementById('mbar');
+
+  // headers: split into the lines the browser actually wraps, then let each line rise in turn
+  const heads = [...document.querySelectorAll('.h-xl,.h-l,.h-m')];
+  const splitHead = h => {
+    if (!h.dataset.src) h.dataset.src = h.innerHTML;
+    const toks = h.dataset.src.split(/<br\s*\/?>/i).map(p => p.replace(/<em>(.*?)<\/em>/g, (m, t) => t.trim().split(/\s+/).map(w => `<em>${w}</em>`).join(' ')).trim().split(/\s+(?![^<]*>)/));
+    h.innerHTML = toks.map(ws => ws.map(w => `<span class="hw">${w}</span>`).join(' ')).join('<br>');
+    const lines = []; let top = null;
+    h.querySelectorAll('.hw').forEach(w => { const t = w.offsetTop; if (top === null || Math.abs(t - top) > 4) { lines.push([]); top = t; } lines[lines.length - 1].push(w.innerHTML); });
+    h.innerHTML = lines.map((l, i) => `<span class="ln"><span class="ln__i" style="transition-delay:${i * 110}ms">${l.join(' ').replace(/<\/em> <em>/g, ' ')}</span></span>`).join('');
+  };
+  const hio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); hio.unobserve(e.target); } }), { threshold: .25, rootMargin: '0px 0px -6% 0px' });
+  heads.forEach(h => { h.classList.add('split'); splitHead(h); hio.observe(h); });
+  let hw = innerWidth;
+  const resplit = () => heads.forEach(splitHead);
+  addEventListener('resize', () => { if (innerWidth !== hw) { hw = innerWidth; resplit(); } });
+  document.fonts && document.fonts.ready.then(resplit);
+
+  // reveals
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add('in'); io.unobserve(e.target); }), { threshold: .2, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+  io.observe(document.getElementById('mbars'));
+
+  // videos: one plays at a time, with sound
+  const tvs = [...document.querySelectorAll('.tv')];
+  tvs.forEach(f => {
+    const v = f.querySelector('video');
+    f.querySelector('.tv__play').addEventListener('click', () => {
+      tvs.forEach(o => { if (o !== f) { o.querySelector('video').pause(); o.classList.remove('playing'); o.querySelector('video').controls = false; } });
+      v.controls = true; v.play(); f.classList.add('playing');
+      if (f.id === 'pvid') f.parentElement.classList.add('on');
+    });
+    v.addEventListener('ended', () => { f.classList.remove('playing'); v.controls = false; v.load(); f.parentElement.classList.remove('on'); });
+  });
+
+  // on-this-page: highlight the section in view
+  const toc = [...document.querySelectorAll('#toc a')];
+  const secs = toc.map(a => document.querySelector(a.getAttribute('href')));
+  const spy = () => {
+    let k = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .35) k = i; });
+    toc.forEach((a, i) => a.classList.toggle('on', i === k));
+  };
+
+  const onScroll = () => { mbar.classList.toggle('show', scrollY > innerHeight * .6); spy(); };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // results marquee: duplicate the set for a seamless loop
+  const mset = document.querySelector('.marq__set');
+  const clone = mset.cloneNode(true); clone.setAttribute('aria-hidden', 'true'); mset.after(clone);
+
+  // review strip arrows
+  const ts = document.getElementById('tstrip'), tp = document.getElementById('tPrev'), tn = document.getElementById('tNext');
+  const tStep = () => ts.querySelector('.tq:not(.tq--wide)').offsetWidth + 20;
+  tp.addEventListener('click', () => ts.scrollBy({ left: -tStep() }));
+  tn.addEventListener('click', () => ts.scrollBy({ left: tStep() }));
+  const tUpd = () => { tp.disabled = ts.scrollLeft < 4; tn.disabled = ts.scrollLeft + ts.clientWidth >= ts.scrollWidth - 4; };
+  ts.addEventListener('scroll', tUpd, { passive: true }); tUpd();
+
+  // faq
+  document.getElementById('faqList').addEventListener('click', e => {
+    const h = e.target.closest('.qa__h'); if (!h) return;
+    const qa = h.parentElement, open = !qa.classList.contains('open');
+    document.querySelectorAll('.qa.open').forEach(o => { o.classList.remove('open'); o.querySelector('.qa__h').setAttribute('aria-expanded', 'false'); });
+    if (open) { qa.classList.add('open'); h.setAttribute('aria-expanded', 'true'); }
+  });
+
+  // consultation form
+  const form = document.getElementById('form'), cnt = document.getElementById('count');
+  form.msg.addEventListener('input', () => cnt.textContent = form.msg.value.length);
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    let ok = true;
+    form.querySelectorAll('[required]').forEach(f => { const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value)); f.classList.toggle('bad', bad); if (bad && ok) { f.focus(); ok = false; } });
+    if (ok) form.classList.add('sent');
+  });
+  form.addEventListener('input', e => e.target.classList.remove('bad'));
+})();
+</script>
+</body>
+</html>
