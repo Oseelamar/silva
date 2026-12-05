@@ -77,6 +77,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hdr nav a{opacity:.9;transition:opacity .3s,color .3s}
 .hdr nav a:hover{opacity:1;color:var(--orange-hi)}
 .hdr nav a{white-space:nowrap}
+.lang{display:flex;flex:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
+.lang__b{font:600 10.5px/1 var(--sans);letter-spacing:.14em;padding:7px 10px;border-radius:999px;color:rgba(255,255,255,.72);cursor:pointer;transition:background .3s,color .3s}
+.lang__b.is-on{background:#fff;color:var(--ink)}
+.hdr.solid .lang{border-color:rgba(31,23,18,.16)}
+.hdr.solid .lang__b{color:var(--ink-60)}
+.hdr.solid .lang__b.is-on{background:var(--ink);color:#fff}
+@media (max-width:1100px){.hdr .lang{margin-left:auto}}
+@media (max-width:1560px) and (min-width:1101px){html[lang=es] .hdr .hdr__tel{display:none}html[lang=es] .hdr nav{gap:20px}}
+@media (max-width:1280px) and (min-width:1101px){.hdr .hdr__bar{gap:14px}.hdr nav{gap:15px}.hdr nav a{font-size:10.5px;letter-spacing:.1em}html[lang=es] .hdr nav{gap:12px}html[lang=es] .hdr nav a{letter-spacing:.06em}}
+@media (max-width:720px){.hdr .hdr__bar>.btn{display:none}}
+html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)}
 @media (max-width:1380px){.hdr nav{gap:20px}.hdr__bar{gap:20px}}
 @media (max-width:1260px) and (min-width:1101px){.hdr .hdr__tel{display:none}}
 .hdr__tel{color:#fff;transition:color .35s;display:flex;align-items:center;gap:8px;white-space:nowrap}
@@ -821,8 +832,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <a href="../../#voices">Reviews</a>
       <a href="../../#faq">FAQs</a>
       <a href="../../#locations">Locations</a>
-      <a href="#">Español</a>
     </nav>
+    <div class="lang" role="group" aria-label="Language" data-notr><button class="lang__b is-on" type="button" data-lang="en" aria-pressed="true">EN</button><button class="lang__b" type="button" data-lang="es" aria-pressed="false">ES</button></div>
     <a class="hdr__tel" href="tel:2096000874"><i></i>209-600-0874</a>
     <a class="btn btn--glass btn--sm" href="#contact">Free case review</a>
   </div>
@@ -1164,7 +1175,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       <div class="ftr__cols">
         <div><b>Practice areas</b><a href="../car-accident-lawyers/">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="../motorcycle-accident-lawyers/">Motorcycle Accidents</a><a href="../drunk-driving-accident-lawyers/">Drunk Driving Accidents</a><a href="#">Wrongful Death</a></div>
         <div><b>Firm</b><a href="../../attorneys/">Our Team</a><a href="../../#voices">Success Stories</a><a href="#">Articles</a><a href="../../#faq">FAQs</a></div>
-        <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="../../#locations">18 locations</a><a href="#">Español</a></div>
+        <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="../../#locations">18 locations</a></div>
       </div>
     </div>
     <div class="ftr__bot">
@@ -1197,6 +1208,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   heads.forEach(h => { h.classList.add('split'); splitHead(h); hio.observe(h); });
   let hw = innerWidth;
   const resplit = () => heads.forEach(splitHead);
+  window.silvaResplit = resplit;
   addEventListener('resize', () => { if (innerWidth !== hw) { hw = innerWidth; resplit(); } });
   document.fonts && document.fonts.ready.then(resplit);
 
@@ -1260,5 +1272,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   form.addEventListener('input', e => e.target.classList.remove('bad'));
 })();
 </script>
+<script src="../../assets/js/es.js"></script>
+<script src="../../assets/js/lang.js"></script>
 </body>
 </html>
