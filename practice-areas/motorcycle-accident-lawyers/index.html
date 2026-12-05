@@ -93,6 +93,51 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .dd__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 18px}
 .hdr nav .dd__grid a{display:block;padding:10px 12px;border-radius:9px;font:500 14.5px/1.25 var(--sans);letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);opacity:1;transition:background .25s,color .25s}
 .hdr nav .dd__grid a:hover{background:var(--sand);color:#EA580C}
+.burger,.mnav{display:none}
+@media (max-width:1100px){
+  .burger{display:grid;place-content:center;gap:6px;flex:none;width:44px;height:44px;border-radius:11px;background:var(--ink);cursor:pointer;transition:background .35s var(--ease)}
+  .burger span{display:block;width:18px;height:2px;border-radius:2px;background:#fff;transition:transform .45s var(--ease),background .35s}
+  .menu-open .burger{background:#fff}
+  .menu-open .burger span{background:var(--ink)}
+  .menu-open .burger span:first-child{transform:translateY(4px) rotate(45deg)}
+  .menu-open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
+  .mnav{display:flex;flex-direction:column;position:fixed;inset:0;z-index:45;background:#EA580C;color:#fff;padding:96px var(--pad) 24px;overflow-y:auto;overscroll-behavior:contain;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .65s var(--ease),visibility 0s linear .65s}
+  .menu-open .mnav{clip-path:inset(0);visibility:visible;transition:clip-path .65s var(--ease)}
+  .mnav__in{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.28)}
+  .mnav__in>a,.mnav__grp{border-bottom:1px solid rgba(255,255,255,.28);opacity:0;transform:translateY(22px);transition:opacity .4s var(--ease),transform .6s var(--ease)}
+  .menu-open .mnav__in>a,.menu-open .mnav__grp{opacity:1;transform:none}
+  .menu-open .mnav__in>:nth-child(1){transition-delay:.18s}.menu-open .mnav__in>:nth-child(2){transition-delay:.23s}.menu-open .mnav__in>:nth-child(3){transition-delay:.28s}.menu-open .mnav__in>:nth-child(4){transition-delay:.33s}.menu-open .mnav__in>:nth-child(5){transition-delay:.38s}.menu-open .mnav__in>:nth-child(6){transition-delay:.43s}
+  .mnav__l{display:flex;width:100%;justify-content:space-between;align-items:center;padding:14px 0 10px;color:#fff;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(44px,11vw,72px);line-height:.95;text-align:left;cursor:pointer}
+  .mnav__l i{position:relative;flex:none;width:22px;height:22px;margin-right:4px}
+  .mnav__l i::before,.mnav__l i::after{content:"";position:absolute;left:0;top:10px;width:22px;height:2.5px;border-radius:2px;background:#fff;transition:transform .45s var(--ease)}
+  .mnav__l i::after{transform:rotate(90deg)}
+  .mnav__l[aria-expanded="true"] i::after{transform:rotate(0)}
+  .mnav__sub{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--ease)}
+  .mnav__sub>div{overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  .mnav__l[aria-expanded="true"]+.mnav__sub{grid-template-rows:1fr}
+  .mnav__sub a{padding:8px 0;font:500 15px/1.3 var(--sans);color:#fff;opacity:.92}
+  .mnav__sub a:last-child{padding-bottom:22px}
+  .mnav__sub a.mnav__all{grid-column:1/-1;font-weight:700;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;opacity:1;padding:4px 0 10px}
+  .mnav__foot{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:30px;opacity:0;transition:opacity .4s var(--ease)}
+  .menu-open .mnav__foot{opacity:1;transition-delay:.45s}
+  .mnav__btn{height:54px;border-radius:12px;display:grid;place-items:center;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.18)}
+  .mnav__btn--w{background:#fff;color:var(--ink)}
+  .menu-open{overflow:hidden}
+  .menu-open .hdr{transform:none!important}
+  .menu-open .hdr .hdr__bar{background:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  html.menu-open .hdr .hdr__logo .lt{opacity:1;filter:brightness(0) invert(1)}
+html.menu-open .hdr .lang{border-color:rgba(255,255,255,.4)}
+html.menu-open .hdr .lang__b{color:rgba(255,255,255,.85)}
+html.menu-open .hdr .lang__b.is-on{background:#fff;color:var(--ink)}
+html.menu-open .hdr .hdr__tel{color:#fff}
+  html.menu-open .hdr .hdr__logo .dk{opacity:0}
+  html.menu-open .hdr .lang{border-color:rgba(255,255,255,.4)}
+  html.menu-open .hdr .lang__b{color:rgba(255,255,255,.85)}
+  html.menu-open .hdr .lang__b.is-on{background:#fff;color:var(--ink)}
+  .menu-open .hdr .hdr__bar>.btn{display:none}
+  .menu-open .mbar{transform:translateY(130%)!important}
+}
+@media (max-width:1100px) and (min-width:721px){.mnav{padding-top:110px}}
 .lang{display:flex;flex:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
 .lang__b{font:600 10.5px/1 var(--sans);letter-spacing:.14em;padding:7px 10px;border-radius:999px;color:rgba(255,255,255,.72);cursor:pointer;transition:background .3s,color .3s}
 .lang__b.is-on{background:#fff;color:var(--ink)}
@@ -854,8 +899,26 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
     <div class="lang" role="group" aria-label="Language" data-notr><button class="lang__b is-on" type="button" data-lang="en" aria-pressed="true">EN</button><button class="lang__b" type="button" data-lang="es" aria-pressed="false">ES</button></div>
     <a class="hdr__tel" href="tel:2096000874"><i></i>209-600-0874</a>
     <a class="btn btn--glass btn--sm" href="#contact">Free case review</a>
+    
+    <!--burger--><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button><!--/burger-->
   </div>
 </header>
+<!--mnav--><div class="mnav" id="mnav" aria-hidden="true">
+  <nav class="mnav__in" aria-label="Mobile">
+    <div class="mnav__grp"><button class="mnav__l" type="button" aria-expanded="false"><span>Practice Areas</span><i aria-hidden="true"></i></button><div class="mnav__sub"><div><a class="mnav__all" href="../../#areas">All practice areas</a><a href="https://silvainjurylaw.com/practice-areas/personal-injury-lawyers/" target="_blank" rel="noopener">Personal Injury</a><a href="https://silvainjurylaw.com/practice-areas/bicycle-accident-lawyers/" target="_blank" rel="noopener">Bicycle Accidents</a><a href="../../practice-areas/car-accident-lawyers/">Car Accidents</a><a href="https://silvainjurylaw.com/practice-areas/distracted-driving-accident-lawyers/" target="_blank" rel="noopener">Distracted Driving Accidents</a><a href="../../practice-areas/drunk-driving-accident-lawyers/">Drunk Driving Accidents</a><a href="https://silvainjurylaw.com/practice-areas/dog-bite-lawyers/" target="_blank" rel="noopener">Dog Bites</a><a href="https://silvainjurylaw.com/practice-areas/livestock-accident-lawyers/" target="_blank" rel="noopener">Livestock Accidents</a><a href="../../practice-areas/motorcycle-accident-lawyers/">Motorcycle Accidents</a><a href="https://silvainjurylaw.com/practice-areas/pedestrian-accident-lawyers/" target="_blank" rel="noopener">Pedestrian Accidents</a><a href="https://silvainjurylaw.com/practice-areas/product-liability-lawyers/" target="_blank" rel="noopener">Product Liability</a><a href="https://silvainjurylaw.com/practice-areas/truck-accident-lawyers/" target="_blank" rel="noopener">Semi-Truck Accidents</a><a href="https://silvainjurylaw.com/practice-areas/sexual-assault-victims-lawyers/" target="_blank" rel="noopener">Sexual Assault Victims</a><a href="https://silvainjurylaw.com/practice-areas/slip-and-fall-lawyers/" target="_blank" rel="noopener">Slip and Fall</a><a href="https://silvainjurylaw.com/practice-areas/work-injury-lawyers/" target="_blank" rel="noopener">Work Injuries</a><a href="https://silvainjurylaw.com/practice-areas/wrongful-death-lawyers/" target="_blank" rel="noopener">Wrongful Death</a><a href="https://silvainjurylaw.com/practice-areas/premises-liability-lawyers/" target="_blank" rel="noopener">Premises Liability</a><a href="https://silvainjurylaw.com/practice-areas/nursing-home-abuse-lawyers/" target="_blank" rel="noopener">Nursing Home Abuse</a><a href="https://silvainjurylaw.com/practice-areas/sidewalk-accident-lawyers/" target="_blank" rel="noopener">Sidewalk Accident</a><a href="https://silvainjurylaw.com/practice-areas/negligent-security-lawyers/" target="_blank" rel="noopener">Negligent Security</a></div></div></div>
+    <a class="mnav__l" href="../../verdicts-settlements/"><span>Results</span></a>
+    <a class="mnav__l" href="../../attorneys/"><span>Our Team</span></a>
+    <a class="mnav__l" href="../../#voices"><span>Reviews</span></a>
+    <a class="mnav__l" href="../../#faq"><span>FAQs</span></a>
+    <div class="mnav__grp"><button class="mnav__l" type="button" aria-expanded="false"><span>Locations</span><i aria-hidden="true"></i></button><div class="mnav__sub"><div><a class="mnav__all" href="../../locations/">All locations</a><a href="../../locations/#turlock">Turlock</a><a href="../../locations/#merced">Merced</a><a href="../../locations/#modesto">Modesto</a><a href="../../locations/#monterey">Monterey</a><a href="../../locations/#hilmar">Hilmar</a><a href="../../locations/#salinas">Salinas</a><a href="../../locations/#madera">Madera</a><a href="../../locations/#santa-cruz">Santa Cruz</a><a href="../../locations/#hollister">Hollister</a><a href="../../locations/#fresno">Fresno</a><a href="../../locations/#oakdale">Oakdale</a><a href="../../locations/#los-banos">Los Banos</a><a href="../../locations/#san-francisco">San Francisco</a><a href="../../locations/#san-diego">San Diego</a><a href="../../locations/#san-luis-obispo">San Luis Obispo</a><a href="../../locations/#stockton">Stockton</a><a href="../../locations/#los-angeles">Los Angeles</a><a href="../../locations/#visalia">Visalia</a><a href="../../locations/#provo">Provo, UT</a></div></div></div>
+  </nav>
+  <div class="mnav__foot">
+    <a class="mnav__btn mnav__btn--w" href="#contact">Free case review</a>
+    <a class="mnav__btn" href="tel:2096000874">Call 209-600-0874</a>
+  </div>
+</div><!--/mnav-->
+
+
 
 <main>
 <!-- HERO -->
@@ -1261,6 +1324,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
 })();
 </script>
 <script src="../../assets/js/es.js"></script>
+<script src="../../assets/js/menu.js"></script>
 <script src="../../assets/js/lang.js"></script>
 </body>
 </html>
