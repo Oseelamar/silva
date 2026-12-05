@@ -794,11 +794,15 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (max-width:720px){.phero--long h1{font-size:clamp(50px,14.5vw,70px)}}
 
 /* ══ Team page ═══════════════════════════════════════ */
-.thero{padding:140px 0 90px}
+.thero{padding:170px 0 70px;text-align:center}
+.thero__in .phero__txt{max-width:860px;margin:0 auto}
+.thero .crumbs,.thero .phero__cta,.thero .ticks{justify-content:center}
+.thero__p{margin-left:auto;margin-right:auto}
+.thero .ticks{align-items:center}
 .thero .phero__grid{align-items:center}
 .thero h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(72px,9vw,140px);line-height:.84;margin:24px 0 28px}
 .thero h1 em{font-style:normal;color:#EA580C}
-.thero__p{font-size:18px;line-height:1.6;color:var(--ink-60);max-width:540px;margin-bottom:32px}
+.thero__p{font-size:18px;line-height:1.6;color:var(--ink-60);max-width:680px;margin-bottom:32px}
 .mosaic{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
 .mosaic>div{display:flex;flex-direction:column;gap:14px}
 .mosaic>div:last-child{margin-top:48px}
@@ -909,7 +913,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 <main>
 <section class="phero thero">
-  <div class="wrap phero__grid">
+  <div class="wrap thero__in">
     <div class="phero__txt">
       <nav aria-label="Breadcrumb"><ol class="crumbs">
         <li><a href="../">Home</a></li>
@@ -926,10 +930,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <li><svg><use href="#check"/></svg>You pay nothing unless we win</li>
         <li><svg><use href="#check"/></svg>Se habla español</li>
       </ul>
-    </div>
-    <div class="mosaic" aria-hidden="true">
-      <div><figure><img src="../assets/team/michael-joe-silva.jpg" alt=""><figcaption>Michael Joe Silva</figcaption></figure><figure><img src="../assets/team/tanner-combs.jpg" alt=""><figcaption>Tanner Combs</figcaption></figure></div>
-      <div><figure><img src="../assets/team/cassidy-jensen.jpg" alt=""><figcaption>Cassidy Jensen</figcaption></figure><figure><img src="../assets/team/lina-yoo.jpg" alt=""><figcaption>Lina Yoo</figcaption></figure></div>
     </div>
   </div>
 </section>
@@ -990,7 +990,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
       </div>
       <div class="ftr__cols">
         <div><b>Practice areas</b><a href="../practice-areas/car-accident-lawyers/">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="../practice-areas/motorcycle-accident-lawyers/">Motorcycle Accidents</a><a href="../practice-areas/drunk-driving-accident-lawyers/">Drunk Driving Accidents</a><a href="#">Wrongful Death</a></div>
-        <div><b>Firm</b><a href="./">Our Team</a><a href="../#voices">Success Stories</a><a href="#">Articles</a><a href="../#faq">FAQs</a></div>
+        <div><b>Firm</b><a href="../attorneys/">Our Team</a><a href="../#voices">Success Stories</a><a href="#">Articles</a><a href="../#faq">FAQs</a></div>
         <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="../#locations">18 locations</a><a href="#">Español</a></div>
       </div>
     </div>
