@@ -76,6 +76,22 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .hdr nav a{opacity:.9;transition:opacity .3s,color .3s}
 .hdr nav a:hover{opacity:1;color:var(--orange-hi)}
 .hdr nav a{white-space:nowrap}
+.hdr__bar{position:relative}
+.dd{display:flex;align-items:center;align-self:stretch}
+.hdr nav .dd>a{display:inline-flex;align-items:center;gap:6px}
+.dd>a svg{width:10px;height:10px;transition:transform .35s var(--ease)}
+.dd:hover>a svg,.dd:focus-within>a svg{transform:rotate(180deg)}
+.dd__p{position:absolute;left:0;right:0;top:calc(100% + 10px);z-index:60;background:#F6F2EA;color:var(--ink);border-radius:20px;padding:24px 26px 22px;box-shadow:0 34px 70px -24px rgba(20,16,13,.42),0 0 0 1px rgba(31,23,18,.07);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s var(--ease),transform .4s var(--ease),visibility 0s linear .4s}
+.dd__p::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.dd:hover .dd__p,.dd:focus-within .dd__p{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.dd__head{display:flex;justify-content:space-between;align-items:center;padding:0 12px 16px;margin-bottom:10px;border-bottom:1px solid var(--sand-2)}
+.dd__head b{font-family:var(--disp);font-weight:700;font-size:30px;line-height:1;text-transform:uppercase;letter-spacing:0}
+.hdr nav .dd__all{display:inline-flex;align-items:center;gap:8px;color:var(--ink);opacity:1;font-size:10.5px}
+.dd__all svg{width:14px;height:14px}
+.hdr nav .dd__all:hover{color:#EA580C}
+.dd__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 18px}
+.hdr nav .dd__grid a{display:block;padding:10px 12px;border-radius:9px;font:500 14.5px/1.25 var(--sans);letter-spacing:0;text-transform:none;white-space:normal;color:var(--ink);opacity:1;transition:background .25s,color .25s}
+.hdr nav .dd__grid a:hover{background:var(--sand);color:#EA580C}
 .lang{display:flex;flex:none;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
 .lang__b{font:600 10.5px/1 var(--sans);letter-spacing:.14em;padding:7px 10px;border-radius:999px;color:rgba(255,255,255,.72);cursor:pointer;transition:background .3s,color .3s}
 .lang__b.is-on{background:#fff;color:var(--ink)}
@@ -471,12 +487,14 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
       <img class="dk" src="assets/img/logo.svg" alt="" aria-hidden="true">
     </a>
     <nav aria-label="Main">
-      <a href="#areas">Practice Areas</a>
+      <div class="dd"><a href="#areas" aria-haspopup="true">Practice Areas<svg viewBox="0 0 10 10" aria-hidden="true"><path d="m2 3.6 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd__p"><div class="dd__head"><b>Practice areas</b><a class="dd__all" href="#areas">All practice areas<svg aria-hidden="true"><use href="#arr"/></svg></a></div><div class="dd__grid"><a href="https://silvainjurylaw.com/practice-areas/personal-injury-lawyers/" target="_blank" rel="noopener">Personal Injury</a><a href="https://silvainjurylaw.com/practice-areas/bicycle-accident-lawyers/" target="_blank" rel="noopener">Bicycle Accidents</a><a href="practice-areas/car-accident-lawyers/">Car Accidents</a><a href="https://silvainjurylaw.com/practice-areas/distracted-driving-accident-lawyers/" target="_blank" rel="noopener">Distracted Driving Accidents</a><a href="practice-areas/drunk-driving-accident-lawyers/">Drunk Driving Accidents</a><a href="https://silvainjurylaw.com/practice-areas/dog-bite-lawyers/" target="_blank" rel="noopener">Dog Bites</a><a href="https://silvainjurylaw.com/practice-areas/livestock-accident-lawyers/" target="_blank" rel="noopener">Livestock Accidents</a><a href="practice-areas/motorcycle-accident-lawyers/">Motorcycle Accidents</a><a href="https://silvainjurylaw.com/practice-areas/pedestrian-accident-lawyers/" target="_blank" rel="noopener">Pedestrian Accidents</a><a href="https://silvainjurylaw.com/practice-areas/product-liability-lawyers/" target="_blank" rel="noopener">Product Liability</a><a href="https://silvainjurylaw.com/practice-areas/truck-accident-lawyers/" target="_blank" rel="noopener">Semi-Truck Accidents</a><a href="https://silvainjurylaw.com/practice-areas/sexual-assault-victims-lawyers/" target="_blank" rel="noopener">Sexual Assault Victims</a><a href="https://silvainjurylaw.com/practice-areas/slip-and-fall-lawyers/" target="_blank" rel="noopener">Slip and Fall</a><a href="https://silvainjurylaw.com/practice-areas/work-injury-lawyers/" target="_blank" rel="noopener">Work Injuries</a><a href="https://silvainjurylaw.com/practice-areas/wrongful-death-lawyers/" target="_blank" rel="noopener">Wrongful Death</a><a href="https://silvainjurylaw.com/practice-areas/premises-liability-lawyers/" target="_blank" rel="noopener">Premises Liability</a><a href="https://silvainjurylaw.com/practice-areas/nursing-home-abuse-lawyers/" target="_blank" rel="noopener">Nursing Home Abuse</a><a href="https://silvainjurylaw.com/practice-areas/sidewalk-accident-lawyers/" target="_blank" rel="noopener">Sidewalk Accident</a><a href="https://silvainjurylaw.com/practice-areas/negligent-security-lawyers/" target="_blank" rel="noopener">Negligent Security</a></div></div></div>
       <a href="verdicts-settlements/">Results</a>
       <a href="attorneys/">Our Team</a>
       <a href="#voices">Reviews</a>
       <a href="#faq">FAQs</a>
-      <a href="#locations">Locations</a>
+      <div class="dd"><a href="locations/" aria-haspopup="true">Locations<svg viewBox="0 0 10 10" aria-hidden="true"><path d="m2 3.6 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd__p"><div class="dd__head"><b>Our offices</b><a class="dd__all" href="locations/">All locations<svg aria-hidden="true"><use href="#arr"/></svg></a></div><div class="dd__grid"><a href="locations/#turlock">Turlock</a><a href="locations/#merced">Merced</a><a href="locations/#modesto">Modesto</a><a href="locations/#monterey">Monterey</a><a href="locations/#hilmar">Hilmar</a><a href="locations/#salinas">Salinas</a><a href="locations/#madera">Madera</a><a href="locations/#santa-cruz">Santa Cruz</a><a href="locations/#hollister">Hollister</a><a href="locations/#fresno">Fresno</a><a href="locations/#oakdale">Oakdale</a><a href="locations/#los-banos">Los Banos</a><a href="locations/#san-francisco">San Francisco</a><a href="locations/#san-diego">San Diego</a><a href="locations/#san-luis-obispo">San Luis Obispo</a><a href="locations/#stockton">Stockton</a><a href="locations/#los-angeles">Los Angeles</a><a href="locations/#visalia">Visalia</a><a href="locations/#provo">Provo, UT</a></div></div></div>
     </nav>
     <div class="lang" role="group" aria-label="Language" data-notr><button class="lang__b is-on" type="button" data-lang="en" aria-pressed="true">EN</button><button class="lang__b" type="button" data-lang="es" aria-pressed="false">ES</button></div>
     <a class="hdr__tel" href="tel:2096000874"><i></i>209-600-0874</a>
@@ -764,7 +782,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
       <div class="ftr__cols">
         <div><b>Practice areas</b><a href="practice-areas/car-accident-lawyers/">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="practice-areas/motorcycle-accident-lawyers/">Motorcycle Accidents</a><a href="#">Wrongful Death</a></div>
         <div><b>Firm</b><a href="attorneys/">Our Team</a><a href="#voices">Success Stories</a><a href="#">Articles</a><a href="#faq">FAQs</a></div>
-        <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="#locations">18 locations</a></div>
+        <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="locations/">18 locations</a></div>
       </div>
     </div>
     <div class="ftr__bot">
