@@ -741,6 +741,57 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .post{min-height:220px;padding:22px}
   .post h3{font-size:30px}
 }
+
+/* feature panels used by the other practice pages */
+.todo{list-style:none;counter-reset:t;display:flex;flex-direction:column;gap:10px;background:var(--sand);border-radius:22px;padding:14px}
+.todo li{counter-increment:t;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;background:var(--cream);border-radius:16px;padding:22px 24px}
+.todo li::before{content:counter(t);width:52px;height:52px;border-radius:12px;background:var(--sand-2);display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:32px;padding-top:3px}
+.todo li:first-child::before{background:#EA580C;color:#fff}
+.todo h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:30px;line-height:.95;margin:6px 0 8px}
+.todo p{font-size:15px;line-height:1.55;color:var(--ink-60)}
+.ages{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.age{border-radius:22px;padding:28px 26px 30px;min-height:360px;display:flex;flex-direction:column;background:var(--sand)}
+.age b{font-family:var(--disp);font-weight:800;font-size:clamp(84px,8vw,128px);line-height:.8}
+.age small{display:block;margin-top:14px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.age p{margin-top:auto;font-size:16px;line-height:1.5;color:var(--ink-60)}
+.age--hot{background:#EA580C;color:#fff}
+.age--hot p{color:#fff}
+.ages__note{grid-column:1/-1;display:flex;gap:12px;align-items:center;background:var(--ink);color:#fff;border-radius:16px;padding:18px 22px;font-size:15px;line-height:1.45}
+.ages__note svg{flex:none;width:22px;height:22px;color:#EA580C;--tick:#fff}
+.parties{list-style:none;display:flex;flex-direction:column;gap:12px}
+.parties li{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;border-radius:20px;padding:22px 24px;background:var(--sand)}
+.parties li:nth-child(2){background:var(--peach)}
+.parties li:nth-child(3){background:#2B2420;color:#fff}
+.parties li:nth-child(3) p{color:rgba(255,255,255,.72)}
+.parties .picon{margin:0;width:64px;height:64px}
+.parties h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:34px;line-height:.95}
+.parties p{font-size:14.5px;line-height:1.5;color:var(--ink-60);margin-top:6px}
+.dram{margin-top:12px;padding:20px 24px;border:1px solid var(--sand-2);border-radius:20px;font-size:15px;line-height:1.55;color:var(--ink-60)}
+.dram b{color:var(--ink)}
+.limit{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--peach);border-radius:20px;padding:26px 28px;margin:6px 0 24px}
+.limit b{font-family:var(--disp);font-weight:800;font-size:96px;line-height:.8;color:#EA580C}
+.limit b small{font-size:.4em;margin-left:4px}
+.limit p{margin:0;color:var(--ink);font-size:16px}
+@media (max-width:720px){
+  .todo{padding:8px;border-radius:18px;gap:8px}
+  .todo li{padding:18px 16px;gap:14px}
+  .todo li::before{width:42px;height:42px;font-size:26px}
+  .todo h3{font-size:25px}
+  .ages{grid-template-columns:1fr 1fr;gap:8px}
+  .age{min-height:280px;padding:20px 16px;border-radius:18px}
+  .age b{font-size:72px}
+  .age p{font-size:14px}
+  .parties li{padding:18px;gap:14px}
+  .parties .picon{width:52px;height:52px}
+  .parties h3{font-size:27px}
+  .limit{gap:18px;padding:20px}
+  .limit b{font-size:70px}
+}
+.art .closer .chips--dk li{background:rgba(255,255,255,.1);color:#fff;min-height:36px;font-size:14px;padding:0 13px}
+@media (max-width:720px){.stat3[style]{grid-template-columns:1fr!important}}
+.phero--long h1{font-size:clamp(54px,6.3vw,98px);margin:20px 0 24px}
+.frow__txt .h-l{font-size:clamp(44px,5.2vw,78px)}
+@media (max-width:720px){.phero--long h1{font-size:clamp(50px,14.5vw,70px)}}
 </style>
 <script defer src="https://portfolio-analytics.collinsabuduac.workers.dev/t.js"></script>
 </head>
@@ -1114,8 +1165,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
     </div>
     <div class="cards">
       <a class="card rv" href="#"><img src="../../assets/img/california-truck-accident-lawyers-1-1.png" alt="" loading="lazy"><h3>Semi-truck<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
-      <a class="card rv" href="#"><img src="../../assets/img/motorcycle-accidents-1.jpg" alt="" loading="lazy"><h3>Motorcycle<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
-      <a class="card rv" href="#"><img src="../../assets/img/california-drunk-driving-accident-lawyers-1.jpg" alt="" loading="lazy"><h3>Drunk driving<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="../motorcycle-accident-lawyers/"><img src="../../assets/img/motorcycle-accidents-1.jpg" alt="" loading="lazy"><h3>Motorcycle<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
+      <a class="card rv" href="../drunk-driving-accident-lawyers/"><img src="../../assets/img/california-drunk-driving-accident-lawyers-1.jpg" alt="" loading="lazy"><h3>Drunk driving<br>accidents</h3><span class="btn btn--light">Learn more</span></a>
       <a class="card rv" href="#"><img src="../../assets/img/wrongful-death-1.jpg" alt="" loading="lazy"><h3>Wrongful<br>death</h3><span class="btn btn--light">Learn more</span></a>
     </div>
   </div>
@@ -1194,7 +1245,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
         <p>Serious injuries leave you feeling vulnerable and unsure where to turn. Silva Injury Law provides compassionate advocacy to make you whole again – physically, emotionally, and financially.</p>
       </div>
       <div class="ftr__cols">
-        <div><b>Practice areas</b><a href="./">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="#">Motorcycle Accidents</a><a href="#">Wrongful Death</a></div>
+        <div><b>Practice areas</b><a href="../car-accident-lawyers/">Car Accidents</a><a href="#">Semi-Truck Accidents</a><a href="../motorcycle-accident-lawyers/">Motorcycle Accidents</a><a href="../drunk-driving-accident-lawyers/">Drunk Driving Accidents</a><a href="#">Wrongful Death</a></div>
         <div><b>Firm</b><a href="#">Our Team</a><a href="../../#voices">Success Stories</a><a href="#">Articles</a><a href="../../#faq">FAQs</a></div>
         <div><b>Contact</b><a href="tel:2096000874">209-600-0874</a><a href="#contact">Free consultation</a><a href="../../#locations">18 locations</a><a href="#">Español</a></div>
       </div>
@@ -1235,7 +1286,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   // reveals
   const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add('in'); io.unobserve(e.target); }), { threshold: .2, rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
-  io.observe(document.getElementById('mbars'));
+  const mb = document.getElementById('mbars'); if (mb) io.observe(mb);
 
   // videos: one plays at a time, with sound
   const tvs = [...document.querySelectorAll('.tv')];
