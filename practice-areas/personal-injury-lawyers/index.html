@@ -867,6 +867,24 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
 .phero--long h1{font-size:clamp(54px,6.3vw,98px);margin:20px 0 24px}
 .frow__txt .h-l{font-size:clamp(44px,5.2vw,78px)}
 @media (max-width:720px){.phero--long h1{font-size:clamp(50px,14.5vw,70px)}}
+/*toc-strip*/
+.toc__ink{display:none}
+@media (max-width:1200px){
+  .toc{display:flex!important;grid-column:1/-1;position:sticky;top:84px;z-index:20;align-self:start;gap:2px;margin:0 0 4px;padding:5px;border-radius:14px;background:rgba(236,229,216,.88);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 10px 30px -18px rgba(31,23,18,.45);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;--fl:0px;--fr:28px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent)}
+  .toc::-webkit-scrollbar{display:none}
+  .toc b{display:none}
+  .toc a{position:relative;z-index:1;flex:none;white-space:nowrap;padding:11px 16px;border-radius:10px;font-size:13.5px;font-weight:600;color:var(--ink-60);background:none!important;transition:color .45s var(--ease)}
+  .toc a.on{color:#fff;font-weight:600}
+  .toc a:last-of-type{margin-right:22px}
+  .toc__ink{display:block;position:absolute;z-index:0;left:0;top:5px;bottom:5px;width:0;border-radius:10px;background:var(--ink);transition:transform .55s var(--ease),width .55s var(--ease);pointer-events:none}
+  .side{top:156px}
+  .art section{scroll-margin-top:150px}
+}
+@media (max-width:720px){
+  .toc{top:78px;margin:0 calc(var(--pad) * -.5) 0}
+  .toc a{padding:10px 14px;font-size:13px}
+}
+/*/toc-strip*/
 </style>
 <script defer src="https://portfolio-analytics.collinsabuduac.workers.dev/t.js"></script>
 </head>
@@ -904,6 +922,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
     
     
     
+    
     <!--burger--><button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button><!--/burger-->
   </div>
 </header>
@@ -921,6 +940,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
     <a class="mnav__btn" href="tel:2096000874">Call 209-600-0874</a>
   </div>
 </div><!--/mnav-->
+
 
 
 
@@ -1090,7 +1110,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
       <section id="compensation">
         <span class="tag">Compensation</span>
         <h2 class="h-m">Compensation for your injury-related losses</h2>
-        <p class="lead">A compensatory damages award usually comes in two forms: economic and non-economic damages.</p><ul class="stat3" style="grid-template-columns:1fr 1fr"><li><b>Economic</b><span>Verifiable losses: medical expenses, lost earnings, burial costs, property repair or replacement, substitute domestic services, lost employment and business opportunities.</span></li><li><b>Non-economic</b><span>Subjective losses under Civil Code &sect; 1431.2(b)(2): pain and suffering, mental anguish, emotional distress, loss of companionship and consortium, injury to reputation and humiliation.</span></li></ul><div class="callout"><h3>Punitive damages</h3><p>In some cases, victims can obtain punitive damages, awards intended more to punish reckless or egregious misconduct than to compensate victims. You must prove that the negligent party acted with malice, oppression, or fraud.</p></div><ol class="ntypes"><li><span class="n">1</span><div><h3>Malice</h3><p>Conduct intended to cause injury, or despicable conduct carried on with a willful and conscious disregard for the rights or safety of others.</p></div></li><li><span class="n">2</span><div><h3>Oppression</h3><p>Despicable conduct that subjects a person to cruel and unjust hardship in conscious disregard of that person's rights.</p></div></li><li><span class="n">3</span><div><h3>Fraud</h3><p>An intentional misrepresentation, deceit, or concealment of a material fact, meant to deprive a person of property or legal rights or otherwise cause injury.</p></div></li></ol>
+        <p class="lead">A compensatory damages award usually comes in two forms: economic and non-economic damages.</p><ol class="ntypes"><li><span class="n">1</span><div><h3>Economic damages</h3><p>Verifiable losses: medical expenses, lost earnings, burial costs, property repair or replacement, substitute domestic services, lost employment and business opportunities.</p></div></li><li><span class="n">2</span><div><h3>Non-economic damages</h3><p>Subjective losses under Civil Code &sect; 1431.2(b)(2): pain and suffering, mental anguish, emotional distress, loss of companionship and consortium, injury to reputation and humiliation.</p></div></li></ol><div class="callout"><h3>Punitive damages</h3><p>In some cases, victims can obtain punitive damages, awards intended more to punish reckless or egregious misconduct than to compensate victims. You must prove that the negligent party acted with malice, oppression, or fraud.</p></div><ol class="ntypes"><li><span class="n">1</span><div><h3>Malice</h3><p>Conduct intended to cause injury, or despicable conduct carried on with a willful and conscious disregard for the rights or safety of others.</p></div></li><li><span class="n">2</span><div><h3>Oppression</h3><p>Despicable conduct that subjects a person to cruel and unjust hardship in conscious disregard of that person's rights.</p></div></li><li><span class="n">3</span><div><h3>Fraud</h3><p>An intentional misrepresentation, deceit, or concealment of a material fact, meant to deprive a person of property or legal rights or otherwise cause injury.</p></div></li></ol>
       </section>
 
       <section id="team">
@@ -1324,10 +1344,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
   // on-this-page: highlight the section in view
   const toc = [...document.querySelectorAll('#toc a')];
   const secs = toc.map(a => document.querySelector(a.getAttribute('href')));
-  const spy = () => {
-    let k = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top < innerHeight * .35) k = i; });
-    toc.forEach((a, i) => a.classList.toggle('on', i === k));
-  };
+  const spy = () => {}; // handled by the on-this-page script below
 
   const onScroll = () => { mbar.classList.toggle('show', scrollY > innerHeight * .6); spy(); };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
@@ -1367,5 +1384,76 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
 <script src="../../assets/js/es.js"></script>
 <script src="../../assets/js/menu.js"></script>
 <script src="../../assets/js/lang.js"></script>
+<script>/*toc-js*/
+(() => {
+  const toc = document.getElementById('toc'); if (!toc) return;
+  const links = [...toc.querySelectorAll('a')];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+  const ink = document.createElement('span'); ink.className = 'toc__ink'; ink.setAttribute('aria-hidden', 'true'); toc.prepend(ink);
+  const strip = matchMedia('(max-width:1200px)');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const hdr = document.getElementById('hdr');
+  let cur = -1, lock = false, anim = 0;
+
+  const offset = () => (hdr ? hdr.getBoundingClientRect().bottom : 80) + (strip.matches ? toc.offsetHeight + 18 : 28);
+  const mark = (k, instant) => {
+    if (k === cur && !instant) return; cur = k;
+    links.forEach((a, i) => { a.classList.toggle('on', i === k); if (i === k) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+    if (!strip.matches) return;
+    const a = links[k];
+    ink.style.transition = instant ? 'none' : '';
+    ink.style.width = a.offsetWidth + 'px'; ink.style.transform = `translateX(${a.offsetLeft}px)`;
+    if (instant) { ink.offsetWidth; ink.style.transition = ''; }
+    const left = a.offsetLeft - (toc.clientWidth - a.offsetWidth) / 2;
+    toc.scrollTo({ left: Math.max(0, left), behavior: instant || calm.matches ? 'auto' : 'smooth' });
+  };
+  const spy = () => {
+    if (lock) return;
+    const line = strip.matches ? offset() + 40 : innerHeight * .35;
+    let k = 0; secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top < line) k = i; });
+    mark(k);
+  };
+
+  // smooth, eased scroll to any in-page target
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const glide = (el, done) => {
+    cancelAnimationFrame(anim);
+    const from = scrollY, to = Math.max(0, Math.round(el.getBoundingClientRect().top + scrollY - offset()));
+    const dist = Math.abs(to - from);
+    if (calm.matches || dist < 4) { scrollTo(0, to); done && done(); return; }
+    const dur = Math.min(1100, 420 + dist * .22), t0 = performance.now();
+    const stop = () => { cancelAnimationFrame(anim); removeEventListener('wheel', stop); removeEventListener('touchstart', stop); done && done(); };
+    addEventListener('wheel', stop, { passive: true, once: true }); addEventListener('touchstart', stop, { passive: true, once: true });
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur);
+      scrollTo(0, from + (to - from) * ease(p));
+      if (p < 1) anim = requestAnimationFrame(step); else stop();
+    };
+    anim = requestAnimationFrame(step);
+  };
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const id = a.getAttribute('href'); if (id.length < 2) return;
+    const el = document.getElementById(decodeURIComponent(id.slice(1))); if (!el) return;
+    e.preventDefault();
+    const k = links.indexOf(a);
+    if (k > -1) { lock = true; mark(k); }
+    glide(el, () => { lock = false; spy(); });
+    history.replaceState(null, '', id);
+  });
+
+  const edges = () => { const m = toc.scrollWidth - toc.clientWidth; toc.style.setProperty('--fl', toc.scrollLeft > 2 ? '22px' : '0px'); toc.style.setProperty('--fr', toc.scrollLeft < m - 2 ? '28px' : '0px'); };
+  toc.addEventListener('scroll', edges, { passive: true }); addEventListener('resize', edges); edges();
+  addEventListener('scroll', spy, { passive: true });
+  addEventListener('resize', () => { const k = cur; cur = -1; mark(Math.max(0, k), true); spy(); });
+  strip.addEventListener('change', () => { cur = -1; spy(); });
+  const refit = () => requestAnimationFrame(() => { const k = cur; cur = -1; mark(Math.max(0, k), true); });
+  addEventListener('silva:lang', refit); document.addEventListener('silva:lang', refit);
+  if (document.fonts) document.fonts.ready.then(() => { const k = cur; cur = -1; mark(Math.max(0, k), true); });
+  cur = -1; spy(); if (cur > -1) mark(cur, true);
+})();
+</script><!--/toc-js-->
 </body>
 </html>
