@@ -513,6 +513,34 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
   .ink .w{opacity:1}
   .marq{overflow-x:auto}
 }
+/*unap*/
+.unap{--night:#0D0A08;background:linear-gradient(var(--night),var(--night)) var(--night);color:#fff;padding:120px 0 110px}
+.unap .tag{background:rgba(255,255,255,.1);color:rgba(255,255,255,.86)}
+.unap .h-l em{font-style:normal;color:var(--orange)}
+.unap .sec-head p{color:rgba(255,255,255,.62)}
+.unap .tnav__b{background:rgba(255,255,255,.1);color:#fff}
+.unap .tnav__b:hover{background:var(--orange)}
+.sh{position:relative;flex:none;width:clamp(220px,18.5vw,272px);aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#1a1411;scroll-snap-align:start;cursor:pointer}
+.sh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.sh:hover img{transform:scale(1.045)}
+.sh::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,10,8,0) 38%,rgba(13,10,8,.55) 62%,rgba(13,10,8,.94));transition:opacity .4s}
+.sh__play{position:absolute;z-index:2;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:var(--orange);display:grid;place-items:center;transition:transform .45s var(--ease),opacity .3s}
+.sh__play svg{width:20px;height:20px;margin-left:3px}
+.sh:hover .sh__play{transform:scale(1.08)}
+.sh figcaption{position:absolute;z-index:2;left:20px;right:20px;bottom:18px;transition:opacity .3s}
+.sh figcaption b{display:block;font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:25px;line-height:.96}
+.sh figcaption span{display:block;margin-top:9px;font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.sh iframe{position:absolute;z-index:3;inset:0;width:100%;height:100%;border:0;background:#000}
+.sh.playing::after,.sh.playing figcaption,.sh.playing .sh__play{opacity:0;pointer-events:none}
+.unap__foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:28px}
+.unap__foot p{font-size:14px;color:rgba(255,255,255,.5)}
+.unap .btn--dark{background:#fff;color:var(--ink)}
+@media (max-width:720px){
+  .unap{padding:84px 0 80px}
+  .sh{width:min(64vw,250px)}
+  .sh figcaption b{font-size:23px}
+}
+/*/unap*/
 </style>
 <script defer src="https://portfolio-analytics.collinsabuduac.workers.dev/t.js"></script>
 </head>
@@ -761,6 +789,21 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
     <p class="disc">Client testimonials reflect individual experiences and are not representative of all clients or outcomes.</p>
   </div>
 </section>
+
+
+
+<!-- UNAPOLOGETICALLY OURSELVES -->
+<section class="unap" id="ourselves">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="tag">Behind the scenes</span><h2 class="h-l" style="margin-top:16px">We're unapologetically <em>ourselves</em></h2><p>We take our work seriously and we take your case seriously. But we don't take ourselves too seriously. To our clients we are more than just their lawyers; we're listeners, helpers, and healers.</p></div>
+      <div class="tnav"><button class="tnav__b" id="shPrev" type="button" aria-label="Previous shorts"><svg viewBox="0 0 20 20"><path d="M17 10H4M9 4.5 3.5 10 9 15.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="tnav__b" id="shNext" type="button" aria-label="Next shorts"><svg><use href="#arr"/></svg></button></div>
+    </div>
+    <div class="tstrip rv" id="shstrip"><figure class="sh" data-yt="vy9wW-PnRrM"><img src="https://i.ytimg.com/vi/vy9wW-PnRrM/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: How to stay calm in court"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>How to stay calm in court</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="WIWG304uBo4"><img src="https://i.ytimg.com/vi/WIWG304uBo4/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: Not just a lawyer, a friend who fights for you"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Not just a lawyer, a friend who fights for you</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="oIwtyjdTEkw"><img src="https://i.ytimg.com/vi/oIwtyjdTEkw/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: Thunderclap calls his lawyer"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Thunderclap calls his lawyer</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="mYEvhwm1sGM"><img src="https://i.ytimg.com/vi/mYEvhwm1sGM/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: Some attorneys talk a big game"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Some attorneys talk a big game</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="M_Oqyt-9PlE"><img src="https://i.ytimg.com/vi/M_Oqyt-9PlE/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: LegalJuice x3 = automatic win"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>LegalJuice x3 = automatic win</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="CT7RVBUPNgw"><img src="https://i.ytimg.com/vi/CT7RVBUPNgw/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: The lawyer with Pee-Wee Herman energy"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>The lawyer with Pee-Wee Herman energy</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="lCE-opvyZHI"><img src="https://i.ytimg.com/vi/lCE-opvyZHI/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: The family behind the lawyer"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>The family behind the lawyer</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="5mfISns8NAo"><img src="https://i.ytimg.com/vi/5mfISns8NAo/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: A lawyer who never leaves you hanging"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>A lawyer who never leaves you hanging</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="XYLpq3UiVWA"><img src="https://i.ytimg.com/vi/XYLpq3UiVWA/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: Why clients trust Silva Injury Law"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Why clients trust Silva Injury Law</b><span>YouTube Short</span></figcaption></figure><figure class="sh" data-yt="h4UqyGjvTj8"><img src="https://i.ytimg.com/vi/h4UqyGjvTj8/oardefault.jpg" alt="" loading="lazy"><button class="sh__play" type="button" aria-label="Play: Clearer, and a little more human"><svg viewBox="0 0 16 16"><path d="M3 1.5v13L14 8 3 1.5Z" fill="#fff"/></svg></button><figcaption><b>Clearer, and a little more human</b><span>YouTube Short</span></figcaption></figure></div>
+    <div class="unap__foot rv"><p>Tap any short to play it here.</p><a class="btn btn--dark" href="attorneys/"><span class="btn__t">Meet the team</span><span class="btn__ic"><svg><use href="#arr"/></svg></span></a></div>
+  </div>
+</section>
+<!--/unap-->
 
 <!-- FAQ -->
 <section class="faq" id="faq">
@@ -1025,5 +1068,28 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
 <script src="assets/js/es.js"></script>
 <script src="assets/js/menu.js"></script>
 <script src="assets/js/lang.js"></script>
+<script>/*unap-js*/
+(() => {
+  const st = document.getElementById('shstrip'); if (!st) return;
+  const p = document.getElementById('shPrev'), n = document.getElementById('shNext');
+  const step = () => st.querySelector('.sh').offsetWidth + 20;
+  p.addEventListener('click', () => st.scrollBy({ left: -step() }));
+  n.addEventListener('click', () => st.scrollBy({ left: step() }));
+  const upd = () => { p.disabled = st.scrollLeft < 4; n.disabled = st.scrollLeft + st.clientWidth >= st.scrollWidth - 4; };
+  st.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd); upd();
+  const cards = [...st.querySelectorAll('.sh')];
+  const stop = f => { f.classList.remove('playing'); const fr = f.querySelector('iframe'); if (fr) fr.remove(); };
+  cards.forEach(f => f.addEventListener('click', () => {
+    if (f.classList.contains('playing')) return;
+    cards.forEach(o => o !== f && stop(o));
+    document.querySelectorAll('.tv video').forEach(v => v.pause());
+    const fr = document.createElement('iframe');
+    fr.src = `https://www.youtube-nocookie.com/embed/${f.dataset.yt}?autoplay=1&playsinline=1&rel=0&modestbranding=1`;
+    fr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; fr.allowFullscreen = true;
+    fr.title = f.querySelector('figcaption b').textContent;
+    f.append(fr); f.classList.add('playing');
+  }));
+})();
+</script><!--/unap-js-->
 </body>
 </html>
