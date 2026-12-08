@@ -1345,6 +1345,7 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
       </ul>
     </div>
     <form class="form rv" id="form" novalidate>
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
       <div class="form__row">
         <label><span>Name <em>Required</em></span><input name="name" required autocomplete="name"></label>
         <label><span>Phone number <em>Required</em></span><input name="phone" type="tel" required autocomplete="tel"></label>
@@ -1462,11 +1463,12 @@ html[lang=es] .phero:not(.vhero):not(.thero) h1{font-size:clamp(50px,5.6vw,88px)
     e.preventDefault();
     let ok = true;
     form.querySelectorAll('[required]').forEach(f => { const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value)); f.classList.toggle('bad', bad); if (bad && ok) { f.focus(); ok = false; } });
-    if (ok) form.classList.add('sent');
+    if (ok && !form.classList.contains('busy')) window.silvaSend(form);
   });
   form.addEventListener('input', e => e.target.classList.remove('bad'));
 })();
 </script>
+<script src="../../assets/js/lead.js"></script>
 <script src="../../assets/js/es.js"></script>
 <script src="../../assets/js/menu.js"></script>
 <script src="../../assets/js/lang.js"></script>
